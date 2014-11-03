@@ -2,9 +2,11 @@ In this tutorial, a Microsoft Outlook Add-in is created that introduces a new Ri
 
 The class name for the Add-in used here is `JoaAddin1` and it is placed in the package `addin1`. 
 
-## Prepare Add-in Project
+## Required previous steps: 
 * [Setup Development Environment](Setup-Development-Environment)
 * [Create a New Eclipse Workspace](Create-a-New-Eclipse-Workspace)
+
+## Create Add-in Project
 * [Create a New Add-in project](Create-a-New-Add-in-Project)
 
 ## Create Add-in Class
