@@ -6,7 +6,7 @@ This page describes how to setup the development environment.
 * Unpack Eclipse e.g. into C:\Program Files\eclipse
 
 ## Assign a Java runtime to Eclipse
-Eclipse tends to loos the location of the Java runtime, if another Java version is installed later. For this reason, one should follow the recommendation of the Eclipse team and specify the Java runtime to be used in the eclipse.ini file. Unfortunately this file does not have valid line breaks (in Windows). So it cannot be edited with notepad. 
+Eclipse tends to lose the location of the Java runtime, if another Java version is installed later. For this reason, one should follow the recommendation of the Eclipse team and specify the Java runtime to be used in the eclipse.ini file. Unfortunately this file does not have valid line breaks (in Windows). So it cannot be edited with notepad. 
 * Start "WordPad" from Windows Accessories and open the file "eclipse.ini" from the installation directory, e.g. "C:\Program Files\eclipse\eclipse.ini".
 * "Specifying the JVM" as described [here](https://wiki.eclipse.org/Eclipse.ini), the lines "-vm 'newline' C:\Program Files\Java\jre8\bin\javaw.exe" are needed.
 
