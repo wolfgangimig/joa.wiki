@@ -77,7 +77,7 @@ Ribbon.Microsoft.Outlook.Explorer.xml:
 * Register the Add-in: Eclipse toolbar, drop-down list next to "bug" button, "Addin1 Register". This step is usually necessary only once. It might be also useful, if Outlook has disabled the Add-in, because it removes the state information that Outlook tracks about it. 
 * Run the Add-in: start "Addin1" in the drop-down list.
 
-_Hint: At this moment, the "Addin1" process has started a system wide "COM Class Factory" for creating COM objects classified by the Add-ins GUID. When Outlook is started in the next step, it uses this factory to instantiate the Add-in. Hence, the Add-in will run in the address space of the "Addin1" process and can be debugged in Eclipse._
+_Hint: At this moment, the "Addin1" process has started a system wide "COM Class Factory" for creating instances of our Add-in class. When Outlook is started in the next step, it uses this factory to instantiate the Add-in. Hence, the Add-in will run in the address space of the "Addin1" process and can be debugged in Eclipse._
 
 * Start Outlook
 * A new Ribbon tab should be displayed named "JOA Tutorial". 
