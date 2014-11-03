@@ -1,0 +1,19 @@
+This page lists the steps to configure an Eclipse workspace for developing Add-ins with JOA.
+
+[Required previous step: Setup Development Environment](Setup-Development-Environment)
+
+## Configure Eclipse
+* Start Eclipse and choose a new workspace directory
+* Click the button with the arrow icon at the top right corner of the welcome page (hint text "Workbench")
+* Click in the main menu: Window - Preferences
+* In dialog "Preferences", expand in the left tree: Java - Installed JREs 
+* Click button "Add...", select "Standard VM"
+* In dialog "JRE Definition", click "Directoy..." and select the installation directory of the 32bit JDK, e.g. "D:\Program Files (x86)\Java\jdk1.8.0_20".
+* Change the JRE name field to "jdk8_32".
+* Click "Finish"
+* In dialog "Preferences", click the check box left to "jdk8_32" in order to set this JDK as the default runtime for new java projects.
+* Click button "Add..." again and select "Standard VM".
+* In dialog "JRE Definition", click "Directoy..." and select the installation directory of the 64bit JDK, e.g. "D:\Program Files\Java\jdk1.8.0_20".
+* Change the JRE name field to "jdk8_64".
+* Click "Finish"
+* Click "OK"

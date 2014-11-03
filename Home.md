@@ -1,1 +1,18 @@
-Welcome to the joa wiki!
+# Welcome to the Java Library for Microsoft Outlook Add-ins
+
+## Overview
+This library enables you to create Add-ins for Microsoft Outlook with Java. It is based on the official APIs for writing COM Add-ins for Microsoft Outlook and offers the following opportunities:
+* Customize the Ribbon toolbar of explorer and inspector windows
+* Add custom task panes to explorer and inspector windows
+* Add form regions to inspector windows
+* Access the Outlook object model
+
+## Requirements
+* Microsoft Outlook 2010 or 2013 - NOT Outlook Express
+* Windows 7 or newer
+* JDK 8
+* Java IDE, e.g. Eclipse Juno or newer
+* JOA, download as ZIP archive or clone the GIT repository.
+
+Your further reading might start with the [Tutorial](https://github.com/wolfgangimig/joa/wiki/Tutorial).
+test-local-change 
