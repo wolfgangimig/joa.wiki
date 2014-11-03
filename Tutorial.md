@@ -97,7 +97,7 @@ _Hint: this additional process is a common reason, that breakpoints are not hit.
 * Close Outlook. (The additional "javaw.exe*32" disappears in the Task Manager)
 
 ## Add a Button Click Handler
-There is already a handler function defined in the Ribbon XML code: `... onAction="onHappyButtonClicked"...`. Now, a corresponding Java function is defined to react on the click. In this example, a note item is created, when the button is pressed.
+There is already a handler function specified in the Ribbon XML code: `... onAction="onHappyButtonClicked"...`. Now, a corresponding Java function is defined to react on the click. In this example, a note item is created, when the button is pressed.
 
 * Open class `JoaAddin1` in the editor.
 * Add the following code to the class
