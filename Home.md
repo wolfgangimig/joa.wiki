@@ -15,4 +15,3 @@ This library enables you to create Add-ins for Microsoft Outlook with Java. It i
 * JOA, download as ZIP archive or clone the GIT repository.
 
 Your further reading might start with the [Tutorial](https://github.com/wolfgangimig/joa/wiki/Tutorial).
-test-local-change 
