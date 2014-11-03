@@ -244,7 +244,7 @@ JoaAddin1.java:
 ![Custom Task Pane](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/CustomTaskPane.png)
 
 ## Display a Custom Icon in a Button
-The "HappyFace" icon is among several others provided by Microsoft Office. Usually, it is necessary to display your own icons. Outlook queries this icons by calling `getImage` callback functions. The Add-in object will return this images from a `HashMap` that is created at start up.
+The "HappyFace" icon is among several others provided by Microsoft Office. But how can we assign our own images? This is achieved by a `getImage` callback function which is invoked by Outlook. 
 
 * Copy the icon [MyHappyFaceIcon.png](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/MyHappyFaceIcon.png) into the `addin1` package of the source folder "res".
 * Add a new member of type `java.util.Map` and initialize it in the constructor as follows:
