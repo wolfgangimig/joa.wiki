@@ -10,7 +10,7 @@ The class name for the Add-in used here is `JoaAddin1` and it is placed in the p
 ## Create Add-in Class
 * [Create a New Add-in class](Create-a-New-Add-in-Class)
 
-## Create Debug and Run Configurations
+## Create Launch Configurations
 * [Create a New Debug Configuration](Create-a-New-Debug-Configuration)
 
 ## Create Globals Class
