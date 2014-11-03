@@ -277,6 +277,6 @@ JoaAddin1.java:
         return picdisp;
     }
 
-* Save all changes and start the Add-in and Outlook
+* Save all changes, start the Add-in and start Outlook
 
 ![Custom Button Image](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/CustomButtonImage.png)
