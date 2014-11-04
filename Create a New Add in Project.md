@@ -16,7 +16,7 @@ This page describes how to create a new Add-in project.
 * In dialog "Properties for ..." select "Java Build Path" in the left tree
 * Select tab "Libraries"
 * Select "Java System Library..." and click "Edit..."
-* Choose "Workspace default JRE..." (which should be jdk8_32), "Finish"
+* Choose "Workspace default JRE...", "Finish"
 * In dialog "Proerties", click button "OK"
 
 ## Configure the additional libraries 
