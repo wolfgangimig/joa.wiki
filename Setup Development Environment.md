@@ -24,5 +24,5 @@ Example (the path to javaw.exe must fit the Java runtime installation):
 Download and install JDK 8 for Windows 32bit and 64bit from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
 
 ## Download JOA
-* Download JOA as ZIP package or clone the GIT repository.
+* Download JOA as [ZIP](https://github.com/wolfgangimig/joa/archive/master.zip) package or clone the GIT repository.
 * Provide the "lib" folder in an arbitrary directory. It is called **lib.dir** in the wiki pages.
