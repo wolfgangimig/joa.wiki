@@ -90,7 +90,7 @@ _Hint: At this moment, the "Addin1" process has started a system wide "COM Class
 _Hint: Thereby you can watch in the Eclipse debugger window, that the "Addin1" process is terminated too. This happens some seconds after the Outlook window has disappeared. Outlook calls `OutlookAddin.onQuit` on termination and this function calls `Platform.exit()`._
 
 * Start Outlook again. Do not start the "Addin1".
-* Since Outlook (resp. Windows) does not find a running "COM Class Factory" for the Add-in's GUID, it starts a new process from the location found in the registry data of the Add-in. In the Task Manager, an additional "javaw.exe*32" process is visible - "*32", as far as your running Windows 64bit and you selected the "jdk8_32" in the project configuration.
+* Since Outlook (resp. Windows) does not find a running "COM Class Factory" for the Add-in's GUID, it starts a new process from the location found in the registry data of the Add-in. In the Task Manager, an additional "javaw.exe*32" process is visible - "*32", as far as your running Windows 64bit and you selected the "jdk8_32" in the project configuration (since your Outlook is 32bit).
 
 _Hint: this additional process is a common reason, that breakpoints are not hit. Outlook is connected to this process and not to the one that is running under the debugger._
 
