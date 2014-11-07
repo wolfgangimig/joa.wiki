@@ -23,3 +23,5 @@ This page lists the steps to configure an Eclipse workspace for developing Add-i
 ### Set Default JRE
 * In dialog "Preferences", set the default JDK as follows: Click the check box left to "jdk8_32", if your Outlook is 32bit. Click the check box left to "jdk8_64", if your Outlook is 64bit.
 * Click "OK"
+
+_Hint: Although your JOA Add-in and Outlook run in different processes, they should always run with the same processor architecture model (32/64 bit). This is because Outlook has to load the joa.dll for displaying task panes and form regions. This DLL is usually extracted from the joa-with-dlls.jar file, but only for the same architecture as the JRE is executed._
