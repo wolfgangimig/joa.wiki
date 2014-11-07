@@ -15,3 +15,5 @@ This library enables you to create Add-ins for Microsoft Outlook with Java. It i
 * JOA, download as ZIP archive or clone the GIT repository.
 
 Your further reading might start with the [Tutorial](https://github.com/wolfgangimig/joa/wiki/Tutorial).
+
+If you want to ask a question, leave a comment, or report a bug, please use the [issues](https://github.com/wolfgangimig/joa/issues) section.
