@@ -57,5 +57,6 @@ JoaAddin1.java:
     	});
     }
 
-* Launch "Tutorial" and start Outlook, click on "HappyButton".
+* Launch "Tutorial" and start Outlook
+* Click on "HappyButton"
 
