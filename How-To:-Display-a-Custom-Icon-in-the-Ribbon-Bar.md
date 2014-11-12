@@ -1,4 +1,4 @@
-This page describes how to display a custom icon in the ribbon bar. It uses the classes defined in the tutorial example.
+This page describes how to display a custom icon in the ribbon bar. It is based on the classes defined in the tutorial example.
 
 The "HappyFace" icon is among several others provided by Microsoft Office. But how can we assign our own images? This is achieved by a `getImage` callback function which is invoked by Outlook. 
 
