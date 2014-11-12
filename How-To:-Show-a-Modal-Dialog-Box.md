@@ -1,6 +1,7 @@
 A modal dialog stays always on top of the Outlook explorer or inspector window. The user has to close the dialog before she can continue working with Outlook.
 
-Basically, showing a modal dialog is as easy as this:
+### Basically...
+... showing a modal dialog is as easy as this:
 
 
         Dialog1 dialog = new Dialog1();
