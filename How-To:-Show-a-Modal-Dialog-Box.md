@@ -3,7 +3,7 @@ A modal dialog stays always on top of the Outlook explorer or inspector window. 
 ### Example
 This example is based on the [tutorial](Tutorial) project. The custom task pane is extended to open a modal dialog box.
 
-
+![Modal Dialog](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/ModalDialog.png)
 
 * Create a new class `Dialog1` in package `addin1`. 
 * Extend the class from `ModalDialog<String>`
