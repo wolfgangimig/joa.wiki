@@ -10,12 +10,16 @@ This example is based on the classes of the [tutorial](Tutorial) example.
 
 * Replace the button handler function of the "HappyButton" with:
 
+JoaAddin1.java:
+
     public void onHappyButtonClicked(Dispatch ribbonControl) {
     	Platform.runLater(() -> {
     		showDialog();
     	});
     }
 
+
+JoaAddin1.java:
 
 	private void showDialog() {
 		
