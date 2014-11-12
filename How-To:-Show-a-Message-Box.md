@@ -8,7 +8,7 @@ MessageBox.java:
         AsyncResult<Integer> asyncResult)
 
 
-Like modal dialogs, message boxes can only be invoked asynchronously. If the box is closed, the callback expression `asyncResult` is invoked and the ID of the activated button is passed as result parameter.
+Like modal dialogs, message boxes must be associated to an owner window and can only be invoked asynchronously. If the box is closed, the callback expression `asyncResult` is invoked and the ID of the activated button is passed as result parameter.
 
 
 ### Example
