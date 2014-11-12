@@ -6,7 +6,7 @@ This example is based on the [tutorial](Tutorial) project.
 * Create a new class `Dialog1` in package `addin1`. 
 * Extend the class from `ModalDialog<String>`
 * (Press Ctrl-Shift-O to add the required package imports)
-* Add a constructor that sets the dialog title.
+* Add a constructor that sets the dialog's title.
 
 Dialog1.java:
 
@@ -16,4 +16,44 @@ Dialog1.java:
             setTitle("Tutorial Dialog");
         }
     }
+
+
+* Define the function `createScene` that initializes the dialog's view.
+
+Dialog1.java:
+
+	@Override
+	protected Scene createScene() throws ComException {
+		
+		GridPane grid = new GridPane();
+		grid.setAlignment(Pos.CENTER);
+		grid.setHgap(10);
+		grid.setVgap(10);
+		grid.setPadding(new Insets(10));
+
+		Text text = new Text("Enter some text and click a button.");
+		grid.add(text, 0, 0, 2, 1);
+		
+		final TextField textField = new TextField();
+		grid.add(textField, 0, 1, 2, 1);
+
+		Button bnOK = new Button("OK");
+		grid.add(bnOK, 0, 2);
+		Button bnCancel = new Button("Cancel");
+		grid.add(bnCancel, 1, 2);
+		
+		bnOK.setOnAction((e)-> {
+			Dialog1.this.finish(textField.getText());
+		});
+
+		bnCancel.setOnAction((e)-> {
+			Dialog1.this.finish("");
+		});
+		
+
+		Scene dialog = new Scene(grid);
+		
+		return dialog;
+	}
+
 
