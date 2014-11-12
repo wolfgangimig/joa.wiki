@@ -2,7 +2,10 @@ The class `MessageBox` provides convenient functions to show message boxes. This
 
 MessageBox.java:
 
-    public static void show(Object owner, String title, String text, AsyncResult<Integer> asyncResult)
+    public static void show(Object owner, 
+        String title, 
+        String text, 
+        AsyncResult<Integer> asyncResult)
 
 
 Like modal dialogs, message boxes can only be invoked asynchronously. If the box is closed, the callback expression `asyncResult` is invoked and the ID of the activated button is passed as result parameter.
