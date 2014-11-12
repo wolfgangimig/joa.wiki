@@ -1,5 +1,20 @@
 A modal dialog stays always on top of the Outlook explorer or inspector window. The user has to close the dialog before she can continue working with Outlook.
 
+Basically, showing a modal dialog is as easy as this:
+
+
+        Dialog1 dialog = new Dialog1();
+        _Explorer owner = Globals.getThisAddin().getApplication().ActiveExplorer();
+
+        dialog.showAsync(owner, (result, ex) -> {
+            // ... process result or exception
+        });
+
+
+Whereby `Dialog1` is a class derived from `ModalDialog`. It has to implement the function `createScene` which builds the JavaFX scene object. Showing the dialog has to be an asynchronous task, otherwise Outlook would be blocked from processing any messages, including those that were sent to access its object model.
+
+
+
 ### Example
 This example is based on the [tutorial](Tutorial) project. The custom task pane is extended to open a modal dialog box.
 
