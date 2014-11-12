@@ -8,15 +8,7 @@ stage.show();
 ### Example
 This example is based on the classes of the [tutorial](Tutorial) example.
 
-* Replace the button handler function of the "HappyButton" with:
-
-JoaAddin1.java:
-
-    public void onHappyButtonClicked(Dispatch ribbonControl) {
-    	Platform.runLater(() -> {
-    		showDialog();
-    	});
-    }
+* Define a function in JoaAddin1 class that opens a new JavaFX stage window:
 
 
 JoaAddin1.java:
@@ -51,3 +43,15 @@ JoaAddin1.java:
 		
 		stage.toFront();
 	}
+
+
+* Replace the button handler function of the "HappyButton" with:
+
+JoaAddin1.java:
+
+    public void onHappyButtonClicked(Dispatch ribbonControl) {
+    	Platform.runLater(() -> {
+    		showDialog();
+    	});
+    }
+
