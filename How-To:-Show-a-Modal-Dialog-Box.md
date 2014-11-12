@@ -9,6 +9,7 @@ This example is based on the [tutorial](Tutorial) project.
 * Add a constructor that sets the dialog title.
 
 Dialog1.java:
+
     public class Dialog1 extends ModalDialog<String> {
 
         public Dialog1() {
