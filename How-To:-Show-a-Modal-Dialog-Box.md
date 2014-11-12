@@ -59,3 +59,40 @@ Dialog1.java:
 	}
 
 
+* Replace the `createScene` function in class ExplorerTaskPane by this one:
+
+ExplorerTaskPane.java:
+
+	@Override
+	protected Scene createScene() throws ComException {
+		GridPane grid = new GridPane();
+		grid.setHgap(10);
+		grid.setVgap(10);
+		grid.setPadding(new Insets(10));
+		
+		int row = 0;
+		
+		Button btn = new Button("Show Dialog");
+		grid.add(btn, 0, row++);
+		
+		Label userName = new Label("Received text:");
+		grid.add(userName, 0, row++, 2, 1);
+		
+		final TextField userTextField = new TextField();
+		grid.add(userTextField, 0, row++, 2, 1);
+
+		Scene scene = new Scene(grid);
+
+		btn.setOnAction((event) -> {
+			
+			Dialog1 dialog = new Dialog1();
+			_Explorer owner = Globals.getThisAddin().getApplication().ActiveExplorer();
+			
+			dialog.showAsync(owner, (result, ex) -> {
+				userTextField.setText(result);
+			});
+
+		});
+		
+		return scene;
+	}
