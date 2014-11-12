@@ -2,7 +2,7 @@ This page describes how to display a custom icon in the ribbon bar. It is based 
 
 ![Custom Button Image](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/CustomButtonImage.png)
 
-The "HappyFace" icon is among several others provided by Microsoft Office (see [2007 Office System Add-In: Icons Gallery](http://www.microsoft.com/en-us/download/details.aspx?id=11675)). But how can we assign our own images? This is achieved by a `getImage` callback function which is invoked by Outlook. 
+The "HappyFace" icon is among several others provided by Microsoft Office (see [2007 Office System Add-In: Icons Gallery](http://www.microsoft.com/en-us/download/details.aspx?id=11675)). But how can we use our own images? This is achieved by a `getImage` callback function which is invoked by Outlook. 
 
 * Copy the icon [MyHappyFaceIcon.png](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/MyHappyFaceIcon.png) into the `addin1` package of the source folder "res".
 * Add a new member of type `java.util.Map` and initialize it in the constructor as follows:
