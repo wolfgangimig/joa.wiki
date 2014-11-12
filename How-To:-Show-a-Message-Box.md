@@ -21,6 +21,6 @@ JoaAddin1.java:
     public void onHappyButtonClicked(IRibbonControl ribbonControl) {
     	Object owner = getApplication().ActiveWindow();
     	MessageBox.show(owner, "Message", "You pressed the " + ribbonControl.getId(), (result, ex) -> {
-    		System.out.println("This button was pressed=" + result);
+    		System.out.println("MessageBox closed by button=" + result);
     	});
     }
