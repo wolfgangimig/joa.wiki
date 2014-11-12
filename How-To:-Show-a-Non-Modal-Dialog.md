@@ -1,5 +1,22 @@
 Showing a **non-modal** dialog is archived the same way as in any ordinary JavaFX application:
 
+Stage stage = new Stage();
+Scene scene = ... create scene
+stage.setScene();
+stage.show();
+
+### Example
+This example is based on the classes of the [tutorial](Tutorial) example.
+
+* Replace the button handler function of the "HappyButton" with:
+
+    public void onHappyButtonClicked(Dispatch ribbonControl) {
+    	Platform.runLater(() -> {
+    		showDialog();
+    	});
+    }
+
+
 	private void showDialog() {
 		
 		GridPane grid = new GridPane();
