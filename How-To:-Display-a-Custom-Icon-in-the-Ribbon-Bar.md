@@ -1,4 +1,4 @@
-This page describes how to display a custom icon in the ribbon bar. It is based on the classes defined in the tutorial example.
+This page describes how to display a custom icon in the ribbon bar. It is based on the classes defined in the [tutorial](Tutorial) example.
 
 ![Custom Button Image](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/CustomButtonImage.png)
 
