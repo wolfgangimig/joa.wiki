@@ -73,7 +73,8 @@ Dialog1.java:
 	}
 
 
-__Hint: `Dialog1.this.finish()` will invoke the callback expression passed to `dialog.showAsync()`.__
+
+_Hint: `Dialog1.this.finish()` will invoke the callback expression passed to `dialog.showAsync()`._
 
 
 * Replace the `createScene` function in class ExplorerTaskPane by this one:
