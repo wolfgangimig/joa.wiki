@@ -107,9 +107,9 @@ ExplorerTaskPane.java:
 			_Explorer owner = Globals.getThisAddin().getApplication().ActiveExplorer();
 			
 			dialog.showAsync(owner, (result, ex) -> {
-                                if (userTextField.length() != 0) {
-				    userTextField.setText(result);
-                                }
+				if (result.length() != 0) {
+					userTextField.setText(result);
+				}
 			});
 
 		});
