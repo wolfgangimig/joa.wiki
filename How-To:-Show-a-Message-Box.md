@@ -14,3 +14,13 @@ Like modal dialogs, message boxes must be associated to an owner window and can 
 ### Example
 This example is based on the [tutorial](Tutorial) project.
 
+* In class `JoaAddin1` replace the function `onHappyButtonClicked` with the following implementation.
+
+JoaAddin1.java:
+
+    public void onHappyButtonClicked(IRibbonControl ribbonControl) {
+    	Object owner = getApplication().ActiveWindow();
+    	MessageBox.show(owner, "Message", "You pressed the " + ribbonControl.getId(), (result, ex) -> {
+    		System.out.println("This button was pressed=" + result);
+    	});
+    }
