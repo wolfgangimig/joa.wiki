@@ -107,7 +107,9 @@ ExplorerTaskPane.java:
 			_Explorer owner = Globals.getThisAddin().getApplication().ActiveExplorer();
 			
 			dialog.showAsync(owner, (result, ex) -> {
-				userTextField.setText(result);
+                                if (userTextField.length() != 0) {
+				    userTextField.setText(result);
+                                }
 			});
 
 		});
@@ -116,4 +118,7 @@ ExplorerTaskPane.java:
 	}
 
 * Launch "Tutorial" and start Outlook.
-
+* Show task pane
+* Click button "Show Dialog"
+* Enter some text and click "OK"
+* The text should be inserted into the text field in the task pane
