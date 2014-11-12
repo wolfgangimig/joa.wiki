@@ -24,3 +24,8 @@ JoaAddin1.java:
     		System.out.println("MessageBox closed by button=" + result);
     	});
     }
+
+
+* Launch "Tutorial" and start Outlook.
+* Click on "HappyButton"
+
