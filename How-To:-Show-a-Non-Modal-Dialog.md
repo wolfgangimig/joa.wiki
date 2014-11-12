@@ -1,9 +1,11 @@
 Showing a **non-modal** dialog is archived the same way as in any ordinary JavaFX application:
 
-Stage stage = new Stage();
-Scene scene = ... create scene
-stage.setScene();
-stage.show();
+
+    Stage stage = new Stage();
+    Scene scene = ... create scene
+    stage.setScene();
+    stage.show();
+
 
 ### Example
 This example is based on the classes of the [tutorial](Tutorial) example.
