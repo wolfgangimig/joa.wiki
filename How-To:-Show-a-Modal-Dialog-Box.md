@@ -114,3 +114,6 @@ ExplorerTaskPane.java:
 		
 		return scene;
 	}
+
+* Launch "Tutorial" and start Outlook.
+
