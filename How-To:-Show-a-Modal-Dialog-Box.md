@@ -13,7 +13,7 @@ Dialog1.java:
     public class Dialog1 extends ModalDialog<String> {
 
         public Dialog1() {
-		setTitle("Tutorial Dialog");
-	}
+            setTitle("Tutorial Dialog");
+        }
     }
 
