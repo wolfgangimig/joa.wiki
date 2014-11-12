@@ -36,7 +36,7 @@ Dialog1.java:
     }
 
 
-* Define the function `createScene` that initializes the dialog's view.
+* Define the function `createScene` that builds the dialog's view.
 
 Dialog1.java:
 
@@ -68,11 +68,12 @@ Dialog1.java:
 			Dialog1.this.finish("");
 		});
 		
-
 		Scene dialog = new Scene(grid);
-		
 		return dialog;
 	}
+
+
+__Hint: `Dialog1.this.finish()` will invoke the callback expression passed to `dialog.showAsync()`.__
 
 
 * Replace the `createScene` function in class ExplorerTaskPane by this one:
