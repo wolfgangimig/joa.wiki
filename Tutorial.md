@@ -1,4 +1,4 @@
-In this tutorial, a Microsoft Outlook Add-in is created that introduces a new Ribbon tab and a custom task pane in the explorer window. 
+In this tutorial, a Microsoft Outlook Add-in is created that introduces a new Ribbon tab and a custom task pane in the explorer window. The code of the complete example Add-in can be found [here](https://github.com/wolfgangimig/joa/tree/master/java/examples/TutorialAddin1).
 
 The class name for the Add-in used here is `JoaAddin1` and it is placed in the package `addin1`. 
 
