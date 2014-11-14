@@ -24,7 +24,7 @@ The toggle button's state is synchronized with the visibility of the task pane, 
 
 Ribbon.Microsoft.Outlook.Explorer.xml:
 
-<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui"
+    <customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui"
 	onLoad="onLoadRibbon">
 	<ribbon>
             ...
