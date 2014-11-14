@@ -21,7 +21,7 @@ JoaAddin1.java:
     }
 
 
-The toggle button's state is synchronized with the visibility of the task pane, as far as the task pane is not closed by the close button next to the caption. But if the task pane is closed by this button, the ribbon button is not updated. Walk through the following steps to make this work.
+The toggle button's state is already synchronized with the visibility of the task pane, as far as the task pane is not closed by the close button next to the caption. But if the task pane is closed by this button, the ribbon button is not updated. Walk through the following steps to make this work.
 
 * In the ribbon XML definition, add an attribute `onLoad` to the tag `customUI` and specify a handler function name, e.g. `onRibbonLoad`. The Add-in will receive an `IRibbonUI` object by this function.
 * Furthermore, add an attribute `getPressed` to the toggle button definition and assign a handler function name. The ribbon control will call this function to obtain the checked-state of the button.
