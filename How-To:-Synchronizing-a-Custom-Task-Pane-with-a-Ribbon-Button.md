@@ -26,7 +26,7 @@ Ribbon.Microsoft.Outlook.Explorer.xml:
 
     <customUI ... onLoad="onLoadRibbon">
         ...
-	<ribbon>
+        <ribbon>
             ...
                 <toggleButton id="JoaTaskPane" imageMso="HappyFace"
 	            size="large" label="Show/Hide" getPressed="onJoaTaskPaneGetPressed"
