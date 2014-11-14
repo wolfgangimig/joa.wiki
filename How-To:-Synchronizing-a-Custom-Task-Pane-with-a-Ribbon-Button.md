@@ -11,7 +11,7 @@ JoaAddin1.java:
             if (taskPane.hasWindow()) {
                 taskPane.setVisible(pressed); // show or hide task pane
             } else {
-                //... create task pane
+                ... create task pane
             }
         });
     }
