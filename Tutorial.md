@@ -64,7 +64,7 @@ Ribbon.Microsoft.Outlook.Explorer.xml:
      			<tab id="ExplorerTab" label="JOA Tutorial">
     				<group id="Group1" label="Happy Group">
     					<button id="HappyButton" imageMso="HappyFace" size="large"
-    						label="Smile" onAction="onHappyButtonClicked" />
+    						label="Smile" onAction="onSmileButtonClicked" />
     				</group>
     			</tab>
     		</tabs>
@@ -97,7 +97,7 @@ _Hint: this additional process is a common reason, that breakpoints are not hit.
 * Close Outlook. (The additional "javaw.exe*32" disappears in the Task Manager)
 
 ## Add a Button Click Handler
-There is already a handler function specified in the Ribbon XML code: `... onAction="onHappyButtonClicked"...`. Now, a corresponding Java function is defined to react on the click. In this example, a note item is created, when the button is pressed.
+There is already a handler function specified in the Ribbon XML code: `... onAction="onSmileButtonClicked"...`. Now, a corresponding Java function is defined to react on the click. In this example, a note item is created, when the button is pressed.
 
 * Open class `JoaAddin1` in the editor.
 * Add the following code to the class
@@ -105,7 +105,7 @@ There is already a handler function specified in the Ribbon XML code: `... onAct
 
 ... JoadAddin1.java:
 
-    public void onHappyButtonClicked(Dispatch ribbonControl) {
+    public void onSmileButtonClicked(Dispatch ribbonControl) {
         
         // Event handlers triggered from Outlook should not immediately call
         // Outlook functions during processing. This can cause a deadlock.
