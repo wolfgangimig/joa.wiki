@@ -52,7 +52,7 @@ JoaAddin1.java:
         }
 
 
-* Override the event handler `onVisibilityStateChanged` in the task pane class.
+* Override the event handler `onVisibilityStateChanged` in the task pane class. Notify the ribbon bar, that the toggle button has to be refreshed.
 
 ExplorerTaskPane.java:
 
