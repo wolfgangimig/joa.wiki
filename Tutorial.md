@@ -204,7 +204,7 @@ Ribbon.Microsoft.Outlook.Explorer.xml:
     <group>
     ...
     	<toggleButton id="JoaTaskPane" imageMso="HappyFace"
-    		size="large" label="Show/Hide" getPressed="onJoaTaskPaneGetPressed"
+    		size="large" label="Show/Hide"
     		onAction="onJoaTaskPaneClicked" />
     </group>
 
@@ -231,15 +231,6 @@ JoaAddin1.java:
     }
 
 _Hint: the `onAction` handler of a `toggleButton` has an extra argument that specifies the button's state._
-
-* In order to display the correct state of the `toggelButton` at any time the Ribbon bar needs to be updated, a `getPressed` event handler has to be defined. 
-
-JoaAddin1.java:
-
-    public boolean onJoaTaskPaneGetPressed(IRibbonControl control) {
-        boolean ret = taskPane.isVisible();
-        return ret;
-    }
 
 * Save all changes and start the Add-in and Outlook.
 
