@@ -3,6 +3,10 @@ This page is inspired from the [homonymous MSDN article](http://msdn.microsoft.c
 ### Example
 This example is based on the [tutorial](Tutorial) where the task pane `ExplorerTaskPane` and a corresponding ribbon button (with ID `JoaTaskPane`) is defined. Following the tutorial, the ribbon button is already able to show and hide the task pane by its handler function:
 
+Ribbon.Microsoft.Outlook.Explorer.xml:
+
+	<toggleButton id="JoaTaskPane" ... 
+		onAction="onJoaTaskPaneClicked" />
 
 JoaAddin1.java:
 
