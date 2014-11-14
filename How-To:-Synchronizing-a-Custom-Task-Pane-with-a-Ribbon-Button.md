@@ -17,7 +17,32 @@ JoaAddin1.java:
     }
 
 
-Furthermore, the state of the button is already 
+The toggle button's state is synchronized with the visibility of the task pane, as far as the task pane is not closed by the close button next to the caption. But if the task pane is closed by this button, the ribbon button is not updated. Walk through the following steps to make this work.
+
+* In the ribbon XML definition, add an attribute `onLoad` to the tag `customUI` and specify a handler function name, e.g. `onRibbonLoad`.
+* Furthermore, add an attribute `getPressed` to the toggle button definition and assign a handler function name. The ribbon control calls this function to obtain the checked-state of the button.
+
+Ribbon.Microsoft.Outlook.Explorer.xml:
+
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui"
+	onLoad="onLoadRibbon">
+	<ribbon>
+            ...
+                <toggleButton id="JoaTaskPane" imageMso="HappyFace"
+	            size="large" label="Show/Hide" getPressed="onJoaTaskPaneGetPressed"
+	            onAction="onJoaTaskPaneClicked" />
+            ...
+
+
+* Define the handler function in the Add-in class. Return the visibility state of the task pane.
+
+JoaAddin1.java:
+
+    public boolean onJoaTaskPaneGetPressed(IRibbonControl control) {
+        boolean ret = taskPane.isVisible();
+        return ret;
+    }
+
 
 
 
