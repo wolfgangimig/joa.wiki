@@ -52,6 +52,18 @@ JoaAddin1.java:
         }
 
 
+* Override the event handler `onVisibilityStateChanged` in the task pane class.
+
+ExplorerTaskPane.java:
+
+	@Override
+	public void onVisibleStateChange(_CustomTaskPane ctp) throws ComException {
+		Globals.getThisAddin().getRibbon().InvalidateControl("JoaTaskPane");
+	}
+
+
+
+
 
 
 
