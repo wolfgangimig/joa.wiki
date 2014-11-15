@@ -8,7 +8,7 @@ A template ANT script "deploy.xml" for this task can be found at: [lib/deploy](h
 ## Example
 This example uses the Add-in described in the [tutorial](Tutorial).
 
-###Create a deploy.xml script based on the template
+### 1. Create a deploy.xml script based on the template
 The following steps have to be done once for an Add-in project.
 
 * Copy the directory [lib/deploy](https://github.com/wolfgangimig/joa/tree/master/java/lib/deploy) and all included files into the project directory "TutorialAddin1".
@@ -23,7 +23,7 @@ deploy.xml:
 
 * Save the changes
 
-### Perform a first run to obtain a .wxs file
+### 2. Perform a first run to obtain a .wxs file
 The following steps have to be done once for each architecture - 32/64bit.
 
 * In the Package Explorer, right-click on deploy.xml, select "Run As - ANT build ..." 
@@ -39,7 +39,7 @@ The build process starts and finishes with the following line which mentions a p
 * Navigate to the directory and copy the files "JOA Tutorial Addin.wxs" and "JOA Tutorial Addin.ico" to "TutorialAddin1/deploy/32/package/windows".
 * Refresh the Package Explorer view: right-click "TutorialAddin1", select "Refresh".
 
-### Insert the custom actions into the .wxs file
+### 3. Insert the custom actions into the .wxs file
 
 * Open the file "TutorialAddin1/deploy/32/package/windows/JOA Tutorial Addin.wxs". E.g. right-click file in Package Explorer, select "Open With - Text Editor".
 * Insert the following lines into the .wxs file. This lines define the custom actions to be executed to register or un-register the Add-in.
@@ -71,9 +71,15 @@ JOA Tutorial Addin.wxs:
         </Product>
     </Wix>
 
-
-### Execute the ANT script to generate the final MSI
+### 4. Execute the ANT script to generate the final MSI
 
 * Execute the ANT script "deploy.xml" again. 
 * The generated MSI package is stored in "TutorialAddin1/dist/32/bundles.
+
+### 5. Repeat the steps for a 64bit installer
+The steps 2. to 4. have to be repeated for a 64bit installer. In step 2., select the 64bit JDK to run the ANT script.
+
+### 6. Update the MSI installers after code changes
+As long as the properties in deploy.xml do not change, only step 4. has to be executed (for each architecture - 32bit/64bit). If e.g. the version number in deploy.xml has to be incremented, the steps 2. to 4. have to be repeated.
+
 
