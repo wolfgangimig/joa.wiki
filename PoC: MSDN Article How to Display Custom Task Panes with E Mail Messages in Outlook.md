@@ -4,6 +4,8 @@ As a proof of concept, the C# code introduced in the MSDN example [How to Displa
 ![Screenshot](https://github.com/wolfgangimig/joa/blob/master/Screenshot1.png)
 
 
+To start and debug the example, create the launch conditions as described in [Create a new Debug Configuration](https://github.com/wolfgangimig/joa/wiki/Create-a-New-Debug-Configuration). Choose "Outlook14RibbonXAddinJ" as project.
+
 ### Comments on this Example
 * This example shows a JavaFX scene in a custom task pane, see `NoteTaskPane.createScene()`. 
 * A user defined icon is displayed in a ribbon button.
