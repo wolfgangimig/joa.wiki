@@ -38,6 +38,9 @@ The build process starts and finishes with the following line which mentions a p
 
 * Navigate to the directory and copy the files "JOA Tutorial Addin.wxs" and "JOA Tutorial Addin.ico" to "TutorialAddin1/deploy/32/package/windows".
 * Refresh the Package Explorer view: right-click "TutorialAddin1", select "Refresh".
+
+**Insert the custom actions into the .wxs file.**
+
 * Open the file "TutorialAddin1/deploy/32/package/windows/JOA Tutorial Addin.wxs". E.g. right-click file in Package Explorer, select "Open With - Text Editor".
 * Insert the following lines into the .wxs file. This lines define the custom actions to be executed to register or un-register the Add-in.
 
@@ -68,6 +71,8 @@ JOA Tutorial Addin.wxs:
         </Product>
     </Wix>
 
+
+**Execute the ANT script to generate the final MSI.**
 
 * Execute the ANT script "deploy.xml" again. 
 * The generated MSI package is stored in "TutorialAddin1/dist/32/bundles.
