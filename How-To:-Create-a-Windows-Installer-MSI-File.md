@@ -7,4 +7,18 @@ A template ANT script for this task can be found at: [lib/deploy](https://github
 ### Example
 This example uses the Add-in described in the [tutorial](Tutorial).
 
-* 
+* Copy the directory [lib/deploy](https://github.com/wolfgangimig/joa/tree/master/java/lib/deploy) and all included files into the project directory "TutorialAddin1".
+* Edit the file /deploy/deploy.xml and modify the following properties:
+
+deploy.xml:
+
+	<property name="application.name" value="Your Application Name" />
+	<property name="application.version" value="1.0" />
+	<property name="application.vendor" value="Your Vendor Name" />
+
+
+* Save the changes
+* Right-click on deploy.xml, select "Run As - ANT build ..." 
+* In dialog "Edit Configuration" select tab "JRE"
+* Click "Separate JRE" and select "jdk8_32" (resp. "jdk8_64" to create 64bit installer file)
+
