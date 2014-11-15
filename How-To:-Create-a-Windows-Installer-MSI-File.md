@@ -12,21 +12,24 @@ This example uses the Add-in described in the [tutorial](Tutorial).
 
 deploy.xml:
 
-	<property name="application.name" value="Your Application Name" />
-	<property name="application.version" value="1.0" />
-	<property name="application.vendor" value="Your Vendor Name" />
+	<property name="application.name" value="JOA Tutorial Addin" />
+	<property name="application.version" value="1.1" />
+	<property name="application.vendor" value="WILUTIONS" />
 
 
 * Save the changes
-* Right-click on deploy.xml, select "Run As - ANT build ..." 
+* In the Package Explorer, right-click on deploy.xml, select "Run As - ANT build ..." 
 * In dialog "Edit Configuration" select tab "JRE"
 * Click "Separate JRE" and select "jdk8_32" (resp. "jdk8_64" to create 64bit installer file)
 * Click "Run"
 
 
-The build process starts and finishes with this line:
+The build process starts and finishes with the following line which mentions a particular directory name.
 
     Config files are saved to C:\Users\...\AppData\Local\Temp\fxbundler...\windows. Use them to customize package.
+
+
+* Navigate to the directory and copy the files "JOA Tutorial Addin.wxs" and "JOA Tutorial Addin.ico" to "TutorialAddin1/deploy/32/package/windows" (resp. .../64/... for 64bit installer file).
 
 
 
