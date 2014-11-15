@@ -8,7 +8,7 @@ A template ANT script for this task can be found at: [lib/deploy](https://github
 This example uses the Add-in described in the [tutorial](Tutorial).
 
 * Copy the directory [lib/deploy](https://github.com/wolfgangimig/joa/tree/master/java/lib/deploy) and all included files into the project directory "TutorialAddin1".
-* Edit the file /deploy/deploy.xml and modify the following properties:
+* Edit the file TutorialAddin1/deploy/deploy.xml and modify the following properties:
 
 deploy.xml:
 
@@ -21,4 +21,12 @@ deploy.xml:
 * Right-click on deploy.xml, select "Run As - ANT build ..." 
 * In dialog "Edit Configuration" select tab "JRE"
 * Click "Separate JRE" and select "jdk8_32" (resp. "jdk8_64" to create 64bit installer file)
+* Click "Run"
+
+
+The build process starts and finishes with this line:
+
+    Config files are saved to C:\Users\...\AppData\Local\Temp\fxbundler...\windows. Use them to customize package.
+
+
 
