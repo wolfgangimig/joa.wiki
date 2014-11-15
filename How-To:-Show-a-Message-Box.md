@@ -14,11 +14,11 @@ Like modal dialogs, message boxes must be associated to an owner window and can 
 ### Example
 This example is based on the [tutorial](Tutorial) project.
 
-* In class `JoaAddin1` replace the function `onHappyButtonClicked` with the following implementation.
+* In class `JoaAddin1` replace the function `onSmileButtonClicked` with the following implementation.
 
 JoaAddin1.java:
 
-    public void onHappyButtonClicked(IRibbonControl ribbonControl) {
+    public void onSmileButtonClicked(IRibbonControl ribbonControl) {
     	Object owner = getApplication().ActiveWindow();
     	MessageBox.show(owner, "Message", "You pressed the " + ribbonControl.getId(), (result, ex) -> {
     		System.out.println("MessageBox closed by button=" + result);
@@ -27,5 +27,5 @@ JoaAddin1.java:
 
 
 * Launch "Tutorial" and start Outlook.
-* Click on "HappyButton"
+* Click on "Smile"
 
