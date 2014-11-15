@@ -20,7 +20,7 @@ deploy.xml:
 * Save the changes
 * In the Package Explorer, right-click on deploy.xml, select "Run As - ANT build ..." 
 * In dialog "Edit Configuration" select tab "JRE"
-* Click "Separate JRE" and select "jdk8_32" (resp. "jdk8_64" to create 64bit installer file)
+* Click "Separate JRE" and select "jdk8_32"
 * Click "Run"
 
 
@@ -29,7 +29,30 @@ The build process starts and finishes with the following line which mentions a p
     Config files are saved to C:\Users\...\AppData\Local\Temp\fxbundler...\windows. Use them to customize package.
 
 
-* Navigate to the directory and copy the files "JOA Tutorial Addin.wxs" and "JOA Tutorial Addin.ico" to "TutorialAddin1/deploy/32/package/windows" (resp. .../64/... for 64bit installer file).
+* Navigate to the directory and copy the files "JOA Tutorial Addin.wxs" and "JOA Tutorial Addin.ico" to "TutorialAddin1/deploy/32/package/windows".
+* Refresh the Package Explorer view: right-click "TutorialAddin1", select "Refresh".
+* Open the file "TutorialAddin1/deploy/32/package/windows/JOA Tutorial Addin.wxs". E.g. right-click file in Package Explorer, select "Open With - Text Editor".
+* Insert the following lines into the .wxs file:
 
+JOA Tutorial Addin.wxs:
+    <?xml version="1.0" encoding="utf-8"?>
+    <Wix xmlns="http://schemas.microsoft.com/wix/2006/wi"
+         xmlns:util="http://schemas.microsoft.com/wix/UtilExtension">
+        <Product Id="6fe5424f-b19d-4214-800a-038f0e6f911d" Name="JOA Tutorial Addin" ...
+
+            <!-- lines to insert start here ... -->
+
+            <CustomAction Id='RegisterServer' FileKey='LauncherId' ExeCommand='/RegisterServer user' Return='ignore' />
+            <CustomAction Id='UnregisterServer' FileKey='LauncherId' ExeCommand='/UnregisterServer user' Return='ignore' />
+
+            <InstallExecuteSequence>
+                <Custom Action='RegisterServer' After='InstallFinalize'>NOT Installed</Custom>
+                <Custom Action='UnregisterServer' After='InstallInitialize'>(NOT UPGRADINGPRODUCTCODE) AND (REMOVE="ALL")</Custom>
+            </InstallExecuteSequence>
+
+            <!-- lines to insert end here ... -->
+
+        </Product>
+    </Wix>
 
 
