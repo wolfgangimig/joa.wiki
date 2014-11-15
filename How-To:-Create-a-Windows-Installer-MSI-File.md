@@ -8,7 +8,7 @@ A template ANT script "deploy.xml" for this task can be found at: [lib/deploy](h
 ## Example
 This example uses the Add-in described in the [tutorial](Tutorial).
 
-**Create a deploy.xml script based on the template.**
+###Create a deploy.xml script based on the template.
 The following steps have to be done once for an Add-in project.
 
 * Copy the directory [lib/deploy](https://github.com/wolfgangimig/joa/tree/master/java/lib/deploy) and all included files into the project directory "TutorialAddin1".
