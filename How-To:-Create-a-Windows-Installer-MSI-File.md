@@ -35,6 +35,7 @@ The build process starts and finishes with the following line which mentions a p
 * Insert the following lines into the .wxs file:
 
 JOA Tutorial Addin.wxs:
+
     <?xml version="1.0" encoding="utf-8"?>
     <Wix xmlns="http://schemas.microsoft.com/wix/2006/wi"
          xmlns:util="http://schemas.microsoft.com/wix/UtilExtension">
