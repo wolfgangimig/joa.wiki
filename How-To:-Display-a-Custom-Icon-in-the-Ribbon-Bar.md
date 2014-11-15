@@ -25,15 +25,15 @@ JoaAddin1.java:
 Ribbon.Microsoft.Outlook.Explorer.xml:
 
     ...
-        <button id="HappyButton2" getImage="onHappyButton2GetImage" size="large"
+        <button id="SmileButton2" getImage="onSmileButton2GetImage" size="large"
              label="Smile" />
     </group>
 
-* The button definition defines a `getImage` callback named `onHappyButton2GetImage`. Implement a handler function that returns the image.
+* The button definition defines a `getImage` callback named `onSmileButton2GetImage`. Implement a handler function that returns the image.
 
 JoaAddin1.java:
 
-    public Dispatch onHappyButton2GetImage(IRibbonControl control) {
+    public Dispatch onSmileButton2GetImage(IRibbonControl control) {
         Dispatch picdisp = ribbonIcons.get("MyHappyFaceIcon.png");
         return picdisp;
     }
