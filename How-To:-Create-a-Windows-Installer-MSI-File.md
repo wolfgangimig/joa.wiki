@@ -9,7 +9,6 @@ A template ANT script "deploy.xml" for this task can be found at: [lib/deploy](h
 This example uses the Add-in described in the [tutorial](Tutorial).
 
 ### 1. Create a deploy.xml script based on the template
-The following steps have to be done once for an Add-in project.
 
 * Copy the directory [lib/deploy](https://github.com/wolfgangimig/joa/tree/master/java/lib/deploy) and all included files into the project directory "TutorialAddin1".
 * Edit the file TutorialAddin1/deploy/deploy.xml and modify the following properties:
@@ -24,7 +23,6 @@ deploy.xml:
 * Save the changes
 
 ### 2. Perform a first run to obtain a .wxs file
-The following steps have to be done once for each architecture - 32/64bit.
 
 * In the Package Explorer, right-click on deploy.xml, select "Run As - ANT build ..." 
 * In dialog "Edit Configuration" select tab "JRE"
