@@ -24,8 +24,8 @@ deploy.xml:
 * Save the changes
 
 ### Perform a first run to obtain a .wxs file
+The following steps have to be done once for each architecture - 32/64bit.
 
-* The following steps have to be done only once (for each architecture - 32/64bit).
 * In the Package Explorer, right-click on deploy.xml, select "Run As - ANT build ..." 
 * In dialog "Edit Configuration" select tab "JRE"
 * Click "Separate JRE" and select "jdk8_32"
