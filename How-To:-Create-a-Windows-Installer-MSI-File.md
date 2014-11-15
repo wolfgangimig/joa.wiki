@@ -63,3 +63,5 @@ JOA Tutorial Addin.wxs:
     </Wix>
 
 
+* Execute the ANT script "deploy.xml" again. 
+* The generated MSI package is stored in "TutorialAddin1/dist/32/bundles.
