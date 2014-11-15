@@ -65,7 +65,7 @@ Ribbon.Microsoft.Outlook.Explorer.xml:
     		<tabs>
      			<tab id="ExplorerTab" label="JOA Tutorial">
     				<group id="Group1" label="Happy Group">
-    					<button id="HappyButton" imageMso="HappyFace" size="large"
+    					<button id="SmileButton" imageMso="HappyFace" size="large"
     						label="Smile" onAction="onSmileButtonClicked" />
     				</group>
     			</tab>
