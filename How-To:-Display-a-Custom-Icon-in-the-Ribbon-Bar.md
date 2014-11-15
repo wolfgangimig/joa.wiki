@@ -1,6 +1,6 @@
 The "HappyFace" icon is among several others provided by Microsoft Office (see [2007 Office System Add-In: Icons Gallery](http://www.microsoft.com/en-us/download/details.aspx?id=11675)). But how can we use our own images? 
 
-A custom image has to be provided via the `getImage` callback function. 
+To achieve this, a `getImage` callback function has to be implemented in the Add-in class.
 
 ### Example
 This page describes how to display a custom icon in the ribbon bar. It is based on the classes defined in the [tutorial](Tutorial) example.
