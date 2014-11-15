@@ -77,7 +77,7 @@ JOA Tutorial Addin.wxs:
 * The generated MSI package is stored in "TutorialAddin1/dist/32/bundles.
 
 ### 5. Repeat the steps for a 64bit installer
-The steps 2. to 4. have to be repeated for a 64bit installer. In step 2., select the 64bit JDK to run the ANT script.
+The steps 2. to 4. have to be repeated for a 64bit installer. In step 2., select the 64bit JDK to run the ANT script. The .wxs file will be generated at location "TutorialAddin1/deploy/32/package/windows/JOA Tutorial Addin.wxs".
 
 ### 6. Update the MSI installers after code changes
 As long as the properties in deploy.xml do not change, only step 4. has to be executed (for each architecture - 32bit/64bit). If e.g. the version number in deploy.xml has to be incremented, the steps 2. to 4. have to be repeated.
