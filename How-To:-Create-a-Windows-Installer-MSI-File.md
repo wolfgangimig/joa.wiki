@@ -32,7 +32,7 @@ The build process starts and finishes with the following line which mentions a p
 * Navigate to the directory and copy the files "JOA Tutorial Addin.wxs" and "JOA Tutorial Addin.ico" to "TutorialAddin1/deploy/32/package/windows".
 * Refresh the Package Explorer view: right-click "TutorialAddin1", select "Refresh".
 * Open the file "TutorialAddin1/deploy/32/package/windows/JOA Tutorial Addin.wxs". E.g. right-click file in Package Explorer, select "Open With - Text Editor".
-* Insert the following lines into the .wxs file:
+* Insert the following lines into the .wxs file. This lines define the custom actions to be executed to register or un-register the Add-in.
 
 JOA Tutorial Addin.wxs:
 
@@ -41,12 +41,12 @@ JOA Tutorial Addin.wxs:
          xmlns:util="http://schemas.microsoft.com/wix/UtilExtension">
         <Product Id="6fe5424f-b19d-4214-800a-038f0e6f911d" Name="JOA Tutorial Addin" 
 
-        ...
-        <UI/>
-        <Icon Id="DesktopIcon.exe" SourceFile="JOA Tutorial Addin.ico" />
-        <Icon Id="StartMenuIcon.exe" SourceFile="JOA Tutorial Addin.ico" />
+            ...
+            <UI/>
+            <Icon Id="DesktopIcon.exe" SourceFile="JOA Tutorial Addin.ico" />
+            <Icon Id="StartMenuIcon.exe" SourceFile="JOA Tutorial Addin.ico" />
 
-            <!-- lines to insert start here ... -->
+            <!-- Lines to insert start here ... -->
 
             <CustomAction Id='RegisterServer' FileKey='LauncherId' ExeCommand='/RegisterServer user' Return='ignore' />
             <CustomAction Id='UnregisterServer' FileKey='LauncherId' ExeCommand='/UnregisterServer user' Return='ignore' />
@@ -56,7 +56,7 @@ JOA Tutorial Addin.wxs:
                 <Custom Action='UnregisterServer' After='InstallInitialize'>(NOT UPGRADINGPRODUCTCODE) AND (REMOVE="ALL")</Custom>
             </InstallExecuteSequence>
 
-            <!-- lines to insert end here ... -->
+            <!-- ... Lines to insert end here -->
 
         </Product>
     </Wix>
