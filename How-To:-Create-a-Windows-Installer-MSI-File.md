@@ -5,12 +5,12 @@ The JDK provides special ANT tasks to generate deployment files. They depend on 
 A template ANT script "deploy.xml" for this task can be found at: [lib/deploy](https://github.com/wolfgangimig/joa/tree/master/java/lib/deploy). Some properties in this script have to be adopted, e.g. the application name. Then, a first run has to be performed, to let the WiX toolset create an additional configuration file (.wxs file). It has to be extended by custom actions for registering and un-registering the Add-in. This procedure has to be accomplished once for 32bit and 64bit separately. 
 
 
-### Example
+## Example
 This example uses the Add-in described in the [tutorial](Tutorial).
 
 **Create a deploy.xml script based on the template.**
+The following steps have to be done once for an Add-in project.
 
-* The following steps have to be done once for an Add-in project.
 * Copy the directory [lib/deploy](https://github.com/wolfgangimig/joa/tree/master/java/lib/deploy) and all included files into the project directory "TutorialAddin1".
 * Edit the file TutorialAddin1/deploy/deploy.xml and modify the following properties:
 
