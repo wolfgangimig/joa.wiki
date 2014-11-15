@@ -7,6 +7,7 @@ A JOA Add-in can be easily debugged as stand-alone Java application, since it ru
 * In dialog "Debug Configurations" select "Java Application" in the left list
 * Press the New button (hint text: "New launch configuration") above the left list
 * Enter a name, e.g. "JoaAddin1"
+* Select a project, e.g. "TutorialAddin1"
 * Enter as "Main class": "com.wilutions.joa.AddinApplication"
 * Optional: select tab "Arguments", enter "-ea" as "VM arguments" to enable assertions
 * Click button "Apply"
