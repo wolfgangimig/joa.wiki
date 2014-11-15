@@ -12,7 +12,7 @@ A modal dialog stays always on top of the Outlook explorer or inspector window. 
         });
 
 
-Whereby `Dialog1` is a class derived from `ModalDialog`. It has to implement the function `createScene` which builds the JavaFX scene object. Showing the dialog has to be an asynchronous task, otherwise Outlook would be blocked from processing any messages, including those that were sent to access its object model.
+Whereby `Dialog1` is a class derived from `ModalDialog`. It has to implement the function `createScene`, which builds the JavaFX scene object. Showing the dialog has to be an asynchronous task, otherwise Outlook would be blocked from processing any messages, including those that were sent to access its object model. An owner window has to be passed. The modal dialog sits always on top of this window and blocks its user interface. Explorer and Inspector windows can be passed as owner. Another modal dialog object can be a valid owner too. 
 
 
 
