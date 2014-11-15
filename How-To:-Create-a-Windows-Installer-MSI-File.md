@@ -2,12 +2,15 @@ This page describes how to create a Windows Installer file for a self-contained 
 
 The JDK provides special ANT tasks to generate deployment files. They depend on the "Windows Installer XML (WiX) toolset" which is a free toolset available at [wixtoolset.org](http://wixtoolset.org/).
 
-A template ANT script "deploy.xml" for this task can be found at: [lib/deploy](https://github.com/wolfgangimig/joa/tree/master/java/lib/deploy). Some properties in this script have to be adopted, e.g. the application name. Then, a first run has to be performed, to let the WiX toolset create an additional configuration file. It has to be extended by custom actions for registering and un-registering the Add-in. This procedure has to be accomplished once for 32bit and 64bit separately. 
+A template ANT script "deploy.xml" for this task can be found at: [lib/deploy](https://github.com/wolfgangimig/joa/tree/master/java/lib/deploy). Some properties in this script have to be adopted, e.g. the application name. Then, a first run has to be performed, to let the WiX toolset create an additional configuration file (.wxs file). It has to be extended by custom actions for registering and un-registering the Add-in. This procedure has to be accomplished once for 32bit and 64bit separately. 
 
 
 ### Example
 This example uses the Add-in described in the [tutorial](Tutorial).
 
+**Create a deploy.xml script based on the template.**
+
+* The following steps have to be done once for an Add-in project.
 * Copy the directory [lib/deploy](https://github.com/wolfgangimig/joa/tree/master/java/lib/deploy) and all included files into the project directory "TutorialAddin1".
 * Edit the file TutorialAddin1/deploy/deploy.xml and modify the following properties:
 
@@ -19,6 +22,10 @@ deploy.xml:
 
 
 * Save the changes
+
+**Perform a first run to obtain a .wxs file.**
+
+* The following steps have to be done only once (for each architecture - 32/64bit).
 * In the Package Explorer, right-click on deploy.xml, select "Run As - ANT build ..." 
 * In dialog "Edit Configuration" select tab "JRE"
 * Click "Separate JRE" and select "jdk8_32"
@@ -28,7 +35,6 @@ deploy.xml:
 The build process starts and finishes with the following line which mentions a particular directory name.
 
     Config files are saved to C:\Users\...\AppData\Local\Temp\fxbundler...\windows. Use them to customize package.
-
 
 * Navigate to the directory and copy the files "JOA Tutorial Addin.wxs" and "JOA Tutorial Addin.ico" to "TutorialAddin1/deploy/32/package/windows".
 * Refresh the Package Explorer view: right-click "TutorialAddin1", select "Refresh".
@@ -65,5 +71,4 @@ JOA Tutorial Addin.wxs:
 
 * Execute the ANT script "deploy.xml" again. 
 * The generated MSI package is stored in "TutorialAddin1/dist/32/bundles.
-
 
