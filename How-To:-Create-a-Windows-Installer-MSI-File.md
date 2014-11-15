@@ -2,7 +2,8 @@ This page describes how to create a Windows Installer file for a self-contained 
 
 The JDK provides special ANT tasks to generate deployment files. They depend on the "Windows Installer XML (WiX) toolset" which is a free toolset available at [wixtoolset.org](http://wixtoolset.org/).
 
-A template ANT script for this task can be found at: [lib/deploy](https://github.com/wolfgangimig/joa/tree/master/java/lib/deploy).
+A template ANT script for this task can be found at: [lib/deploy](https://github.com/wolfgangimig/joa/tree/master/java/lib/deploy). This script has to be adopted and a first run has to be performed, to let the WiX toolset create an additional configuration file. This file has to be extended by custom actions for registering and un-registering the Add-in.
+
 
 ### Example
 This example uses the Add-in described in the [tutorial](Tutorial).
