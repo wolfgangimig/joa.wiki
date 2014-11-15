@@ -39,7 +39,12 @@ JOA Tutorial Addin.wxs:
     <?xml version="1.0" encoding="utf-8"?>
     <Wix xmlns="http://schemas.microsoft.com/wix/2006/wi"
          xmlns:util="http://schemas.microsoft.com/wix/UtilExtension">
-        <Product Id="6fe5424f-b19d-4214-800a-038f0e6f911d" Name="JOA Tutorial Addin" ...
+        <Product Id="6fe5424f-b19d-4214-800a-038f0e6f911d" Name="JOA Tutorial Addin" 
+
+        ...
+        <UI/>
+        <Icon Id="DesktopIcon.exe" SourceFile="JOA Tutorial Addin.ico" />
+        <Icon Id="StartMenuIcon.exe" SourceFile="JOA Tutorial Addin.ico" />
 
             <!-- lines to insert start here ... -->
 
