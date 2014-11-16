@@ -15,7 +15,7 @@ The JavaFX packager task requires to have the main class defined in the project'
 
 TutorialApplication.java:
 
-package addin1;
+    package addin1;
 
     import com.wilutions.joa.AddinApplication;
 
