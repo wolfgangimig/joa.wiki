@@ -33,9 +33,13 @@ TutorialApplication.java:
 
 deploy.xml:
 
+        ...
 	<property name="application.name" value="JOA Tutorial Addin" />
 	<property name="application.version" value="1.1" />
 	<property name="application.vendor" value="WILUTIONS" />
+        ...
+        <property name="javafx.main.class" value="addin.TutorialApplication" />
+        ...
 
 
 * Save the changes
