@@ -8,7 +8,25 @@ A template ANT script "deploy.xml" for this task can be found at: [lib/deploy](h
 ## Example
 This example uses the Add-in described in the [tutorial](Tutorial).
 
-### 1. Create a deploy.xml script based on the template
+### 1. Define a class derived from AddinApplication
+The JavaFX packager task requires to have the main class defined in the project's jar file.
+
+* Define class `TutorialApplication` derived from `AddinApplication`:
+
+TutorialApplication.java:
+
+package addin1;
+
+    import com.wilutions.joa.AddinApplication;
+
+    public class TutorialApplication extends AddinApplication {
+        public static void main(String[] args) {
+            AddinApplication.main(args);
+        }
+    }
+
+
+### 2. Create a deploy.xml script based on the template
 
 * Copy the directory [lib/deploy](https://github.com/wolfgangimig/joa/tree/master/java/lib/deploy) and all included files into the project directory "TutorialAddin1".
 * Edit the file TutorialAddin1/deploy/deploy.xml and modify the following properties:
@@ -22,7 +40,7 @@ deploy.xml:
 
 * Save the changes
 
-### 2. Perform a first run to obtain a .wxs file
+### 3. Perform a first run to obtain a .wxs file
 
 * In the Package Explorer, right-click on deploy.xml, select "Run As - ANT build ..." 
 * In dialog "Edit Configuration" select tab "JRE"
@@ -37,7 +55,7 @@ The build process starts and finishes with the following line which mentions a p
 * Navigate to the directory and copy the files "JOA Tutorial Addin.wxs" and "JOA Tutorial Addin.ico" to "TutorialAddin1/deploy/32/package/windows".
 * Refresh the Package Explorer view: right-click "TutorialAddin1", select "Refresh".
 
-### 3. Insert the custom actions into the .wxs file
+### 4. Insert the custom actions into the .wxs file
 
 * Open the file "TutorialAddin1/deploy/32/package/windows/JOA Tutorial Addin.wxs". E.g. right-click file in Package Explorer, select "Open With - Text Editor".
 * Insert the following lines into the .wxs file. This lines define the custom actions to be executed to register or un-register the Add-in.
@@ -69,12 +87,12 @@ JOA Tutorial Addin.wxs:
         </Product>
     </Wix>
 
-### 4. Execute the ANT script to generate the final MSI
+### 5. Execute the ANT script to generate the final MSI
 
 * Execute the ANT script "deploy.xml" again. 
 * The generated MSI package is stored in "TutorialAddin1/dist/32/bundles".
 
-### 5. Repeat the steps for a 64bit installer
+### 6. Repeat the steps for a 64bit installer
 The steps 2. to 4. have to be repeated for a 64bit installer. In step 2., select the 64bit JDK to run the ANT script. The .wxs file will be generated at location "TutorialAddin1/deploy/32/package/windows/JOA Tutorial Addin.wxs".
 
 ### 6. Update the MSI installers after code changes
