@@ -25,4 +25,4 @@ Download and install JDK 8 for Windows 32bit and 64bit from [here](http://www.or
 
 ## Download JOA
 * Download JOA as [ZIP](https://github.com/wolfgangimig/joa/archive/master.zip) package or clone the GIT repository.
-* Provide the "lib" folder in an arbitrary directory. It is called **lib.dir** in the wiki pages.
+* Provide the "/java/lib" folder in an arbitrary directory. It is called **lib.dir** in the wiki pages.
