@@ -9,5 +9,5 @@ To start and debug the example, create the launch conditions as described in [Cr
 ### Comments on this Example
 * This example shows a JavaFX scene in a custom task pane, see `NoteTaskPane.createScene()`. 
 * A user defined icon is displayed in a ribbon button.
-* An ANT script, `deploy.xml`, is provided to build an MSI installer for a packaged JavaFX application (Java application that includes the JRE). 
+* An ANT script, `deploy.xml`, is provided to build an MSI installer for a packaged JavaFX application - see [How To: Create a Windows Installer MSI File](https://github.com/wolfgangimig/joa/wiki/How-To:-Create-a-Windows-Installer-MSI-File). 
 
