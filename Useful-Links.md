@@ -1,3 +1,6 @@
+### Ribbon Controls
+Collection of ribbon controls, their properties and callback functions.
+[Ribbon XML/Controls](http://www.accessribbon.de/en/?Access_-_Ribbons:Ribbon_XML___Controls).
 
 ### Predefined Icons in Microsoft Office
 This Excel table lists the icons that come with a Microsoft Office installation. Refer to an icon in the custom UI XML definition by `imageMso="iconname"`.
