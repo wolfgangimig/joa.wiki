@@ -9,7 +9,7 @@ A template ANT script "deploy.xml" for this task can be found at: [lib/deploy](h
 This example uses the Add-in described in the [tutorial](Tutorial).
 
 ### 1. Define a class derived from AddinApplication
-The JavaFX packager task requires to have the main class defined in the project's jar file.
+The JavaFX packager tasks requires to have the main class defined in the project's jar file.
 
 * Define class `TutorialApplication` derived from `AddinApplication`:
 
