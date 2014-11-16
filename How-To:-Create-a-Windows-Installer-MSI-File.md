@@ -40,6 +40,8 @@ deploy.xml:
         ...
         <property name="javafx.main.class" value="addin.TutorialApplication" />
         ...
+        <property name="application.classpath" value="joa-without-dlls.jar" />
+        ...
 
 
 * Save the changes
@@ -105,4 +107,3 @@ As long as the properties in "deploy.xml" do not change, only step 4. has to be 
 
 ## Verify Installation
 Install the package and verify that the Add-in is loaded. If it does not succeed, start the application in the target directory with command line option "/Debug". It shows a console window and maybe a helpful error message is displayed.
-
