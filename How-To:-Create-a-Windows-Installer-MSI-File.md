@@ -81,3 +81,6 @@ The steps 2. to 4. have to be repeated for a 64bit installer. In step 2., select
 As long as the properties in "deploy.xml" do not change, only step 4. has to be executed (for each architecture - 32bit/64bit). If e.g. the version number in "deploy.xml" has to be incremented, the steps 2. to 4. have to be repeated.
 
 
+## Verify Installation
+Install the package and verify that the Add-in is loaded. If it does not succeed, start the application in the target directory with command line option "/Debug". It shows a console window and maybe a helpful error message is displayed.
+
