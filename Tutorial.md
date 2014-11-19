@@ -160,6 +160,9 @@ Some minor code changes can be made without restarting the Add-in and Outlook. T
 
 ## Develop a Custom Task Pane
 A task pane integrates with an explorer or inspector window and is usually docked to one side of the window. It displays a JavaFX scene and can contain controls like buttons, text boxes, etc.
+
+![Custom Task Pane](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/CustomTaskPane.png)
+
 * Create a new Java class named `ExplorerTaskPane` in the package `addin1`
 * Specify `com.wilutions.joa.TaskPane` as superclass
 * Implement the function `createScene` which is abstract in the superclass, e.g. create a scene with a single button. The class might look as follows:
@@ -233,5 +236,3 @@ JoaAddin1.java:
 _Hint: the `onAction` handler of a `toggleButton` has an extra argument that specifies the button's state._
 
 * Save all changes and start the Add-in and Outlook.
-
-![Custom Task Pane](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/CustomTaskPane.png)
