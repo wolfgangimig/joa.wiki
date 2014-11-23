@@ -1,3 +1,4 @@
+The example [FolderHomePage](https://github.com/wolfgangimig/joa/tree/master/java/examples/FolderHomePage) is a proof of concept for creating custom folder views.
 
 ![FolderView](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/FolderView.png)
 
