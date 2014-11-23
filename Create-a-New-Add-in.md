@@ -4,5 +4,7 @@ create workspace
 
 create project
 
-crate class
+## [Create a New Add-in Class](https://github.com/wolfgangimig/joa/wiki/Create-a-New-Add-in-Class)
+
+
 
