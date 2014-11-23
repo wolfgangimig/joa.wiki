@@ -1,4 +1,4 @@
-[How-To: Display a Custom Icon in the Ribbon Bar](How-To:-Display-a-Custom-Icon-in-the-Ribbon-Bar)
+[Display a Custom Icon in the Ribbon Bar](How-To:-Display-a-Custom-Icon-in-the-Ribbon-Bar)
 
 [How-To: Synchronizing a Custom Task Pane with a Ribbon Button](How-To:-Synchronizing-a-Custom-Task-Pane-with-a-Ribbon-Button)
 
