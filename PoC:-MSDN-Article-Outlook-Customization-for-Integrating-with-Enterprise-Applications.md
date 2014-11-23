@@ -14,4 +14,4 @@ One has to wrap the view into an ActiveX object and create an HTML page that loa
 With JOA, a custom folder view works basically similar to the MSDN example: an HTML page that loads an ActiveX has to be assigned as the folder's "home page". But the ActiveX is the same for all folder views and is already included in JOA's native library. The view object is just embedded as a child window into the ActiveX. Since it is instantiated inside the Add-in code, it can easily access the internal data model.
 
 ### Prerequisites
-The HTML page is loaded in the security context of the "Trusted Sites". Execution of ActiveX controls must be allowed. Select e.g. default level "Middle-High".
+The HTML page is loaded in the security context of the "Trusted Sites". Execution of ActiveX controls must be allowed. Select e.g. level "Middle-High".
