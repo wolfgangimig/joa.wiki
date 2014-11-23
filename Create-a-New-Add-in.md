@@ -2,9 +2,9 @@ install software
 
 create workspace
 
-create project
+### [Create a Project](https://github.com/wolfgangimig/joa/wiki/Create-a-New-Add-in-Project)
 
-## [Create a New Add-in Class](https://github.com/wolfgangimig/joa/wiki/Create-a-New-Add-in-Class)
+### [Create an Add-in Class](https://github.com/wolfgangimig/joa/wiki/Create-a-New-Add-in-Class)
 
 
 
