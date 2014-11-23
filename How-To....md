@@ -8,3 +8,4 @@
 
 [How To: Create a Windows Installer MSI File](How-To:-Create-a-Windows-Installer-MSI-File)
 
+[How To: Create a Windows Installer MSI File](https://github.com/wolfgangimig/joa/wiki/How-To:-Create-a-Windows-Installer-MSI-File)
