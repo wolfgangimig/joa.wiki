@@ -1,5 +1,5 @@
 
-
+![FolderView](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/FolderView.png)
 
 The MSDN article [Outlook Customization for Integrating with Enterprise Applications](http://msdn.microsoft.com/en-us/library/aa479345.aspx) shows (among others) how to create a custom folder view that replaces the list of items displayed by the Outlook explorer. 
 
