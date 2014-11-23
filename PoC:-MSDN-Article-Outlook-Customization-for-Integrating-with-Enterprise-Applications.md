@@ -1,7 +1,7 @@
 
 ![FolderView](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/FolderView.png)
 
-The MSDN article [Outlook Customization for Integrating with Enterprise Applications](http://msdn.microsoft.com/en-us/library/aa479345.aspx) shows (among others) how to create a custom folder view that replaces the list of items displayed by the Outlook explorer. 
+The MSDN article [Outlook Customization for Integrating with Enterprise Applications](http://msdn.microsoft.com/en-us/library/aa479345.aspx) shows in section "Hosting Managed Controls in Outlook Folder Home Pages" how to create a custom folder view that replaces the list of items displayed by the Outlook explorer. 
 
 
 One has to wrap the view into an ActiveX object and create an HTML page that loads it. The HTML page is assigned as the "home page" of the folder. The ActiveX object can be initialized in JavaScript code on the HTML page. The Outlook application is available and can be passed to the ActiveX e.g. in the body-onLoad event. 
