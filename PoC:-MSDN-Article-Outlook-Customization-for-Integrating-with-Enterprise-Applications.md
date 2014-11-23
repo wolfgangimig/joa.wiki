@@ -14,4 +14,4 @@ Since the HTML browser creates the ActiveX object via COM, all communication bet
 
 
 ## JOA Solution
-With JOA, a custom folder view works basically like the MSDN example: an HTML page that loads an ActiveX has to be assigned as the folder's "home page". But the ActiveX is the same for all folder views and is already included in JOA's native library. The view object is just embedded as a child window into the ActiveX. Since it is instantiated inside the Add-in code, it can easily access the internal data model. It is not required to communicate via COM interfaces.
+With JOA, a custom folder view works basically similar to the MSDN example: an HTML page that loads an ActiveX has to be assigned as the folder's "home page". But the ActiveX is the same for all folder views and is already included in JOA's native library. The view object is just embedded as a child window into the ActiveX. Since it is instantiated inside the Add-in code, it can easily access the internal data model. It is not required to communicate via COM interfaces.
