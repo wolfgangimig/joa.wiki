@@ -9,6 +9,7 @@ This page lists the steps to configure an Eclipse workspace for developing Add-i
 * In dialog "Preferences", expand in the left tree: Java - Installed JREs 
 
 ### Add 32bit JRE
+If you plan to develop for 32bit Windows:
 * Click button "Add...", select "Standard VM"
 * In dialog "JRE Definition", click "Directoy..." and select the installation directory of the 32bit JDK, e.g. "D:\Program Files (x86)\Java\jdk1.8.0_20".
 * Change the JRE name field to "jdk8_32".
