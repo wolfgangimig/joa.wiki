@@ -16,6 +16,7 @@ If you plan to develop for 32bit Windows:
 * Click "Finish"
 
 ### Add 64bit JRE
+If you develop on 64bit Windows:
 * Click button "Add..." again and select "Standard VM".
 * In dialog "JRE Definition", click "Directoy..." and select the installation directory of the 64bit JDK, e.g. "D:\Program Files\Java\jdk1.8.0_20".
 * Change the JRE name field to "jdk8_64".
