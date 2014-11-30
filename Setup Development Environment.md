@@ -21,7 +21,10 @@ Example (the path to javaw.exe must fit the Java runtime installation):
 
 
 ## Install JDKs
-Download and install JDK 8 for Windows 32bit and 64bit from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
+Download and install JDK 8 for Windows from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
+
+The 64bit JDK is requried to develop Add-ins for 64bit Windows (Outlook might be 32 or 64bit). The 32bit JDK is requried to create MSI installer packages for 32bit Windows.
+
 
 ## Download JOA
 * Download JOA as [ZIP](https://github.com/wolfgangimig/joa/archive/master.zip) package or clone the GIT repository.
