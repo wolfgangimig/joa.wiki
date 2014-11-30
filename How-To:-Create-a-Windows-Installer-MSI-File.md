@@ -107,7 +107,7 @@ The steps 2. to 4. have to be repeated for a 64bit installer. In step 2., select
 As long as the properties in "deploy.xml" do not change, only step 4. has to be executed (for each architecture - 32bit/64bit). If e.g. the version number in "deploy.xml" has to be incremented, the steps 2. to 4. have to be repeated.
 
 ### 7. Installation Requirements
-The packaged application depends on Visual Studio 2010 Runtime Components which are not installed by the MSI ([might be fixed in JDK 8u40](https://github.com/zonski/javafx-maven-plugin/issues/74)). 
+The packaged application depends on Visual Studio 2010 Runtime Components which are not installed by the MSI ([might be fixed in JDK 8u40](https://github.com/zonski/javafx-maven-plugin/issues/74)).
 
 [Visual Studio 2010 Runtime Components 64bit](http://www.microsoft.com/de-de/download/details.aspx?id=13523)
 
