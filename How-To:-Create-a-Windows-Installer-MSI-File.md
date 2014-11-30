@@ -106,6 +106,11 @@ The steps 2. to 4. have to be repeated for a 64bit installer. In step 2., select
 ### 6. Update the MSI installers after code changes
 As long as the properties in "deploy.xml" do not change, only step 4. has to be executed (for each architecture - 32bit/64bit). If e.g. the version number in "deploy.xml" has to be incremented, the steps 2. to 4. have to be repeated.
 
+### 7. Installation Requirements
+The packaged application depends on Visual Studio 2010 Runtime Components which are not installed by the MSI ([see](https://github.com/zonski/javafx-maven-plugin/issues/74)). 
 
-## Verify Installation
-Install the package and verify that the Add-in is loaded. If it does not succeed, start the application in the target directory with command line option "/Debug". It shows a console window and maybe a helpful error message is displayed.
+[Visual Studio 2010 Runtime Components 64bit](http://www.microsoft.com/de-de/download/details.aspx?id=13523)
+
+ 
+### 8. Show STDOUT messages
+In order to see messages printed on stdout, start the application in the target directory with command line option "/Debug". 
