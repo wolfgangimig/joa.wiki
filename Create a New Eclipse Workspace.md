@@ -24,4 +24,4 @@ If you plan to develop for 32bit Windows:
 ### Set Default JRE
 * In dialog "Preferences", set the default JDK to "jdk8_64".
 
-_Hint: Because your JOA Add-in and Outlook run in different processes, the Add-in can be executed in a 64bit Java runtime while Outlook runs as 32bit. The reverse constellation, Add-in is 32bit and Outlook is 64bit, is basically possible too. But there is a limitation when registering the native components of the JOA Add-in with Windows: as a 32bit Add-in, it cannot register the native components with the 64bit Windows registry branch._
+_Hint: Because a JOA Add-in and Outlook run in different processes, the Add-in can be executed in a 64bit Java runtime while Outlook runs as 32bit. The reverse constellation, Add-in is 32bit and Outlook is 64bit, is basically possible too. But there is a limitation when registering the native components of the JOA Add-in with Windows: as a 32bit Add-in, it cannot register the native components with the 64bit Windows registry branch._
