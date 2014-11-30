@@ -7,7 +7,7 @@ This library enables you to create Add-ins for Microsoft Outlook with Java. It i
 * Add form regions to inspector windows
 * Access the Outlook object model
 
-To get a picture of the opportunities have a look at the [Proofs of Concept](https://github.com/wolfgangimig/joa/wiki/Proofs-of-Concept).
+To get a picture of the opportunities please have a look at the [Proofs of Concept](https://github.com/wolfgangimig/joa/wiki/Proofs-of-Concept).
 
 ## Requirements
 * Microsoft Outlook 2010 or 2013 - NOT Outlook Express
