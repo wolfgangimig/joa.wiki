@@ -51,9 +51,9 @@ JoaAddin1.java:
             return ribbon;
         }
         ...
-	public void onLoadRibbon(IRibbonUI ribbon) {
-		this.ribbon = ribbon;
-	}
+        public void onLoadRibbon(IRibbonUI ribbon) {
+            this.ribbon = ribbon;
+        }
         ...
         public boolean onJoaTaskPaneGetPressed(IRibbonControl control) {
             boolean ret = taskPane.isVisible();
