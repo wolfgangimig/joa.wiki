@@ -38,6 +38,7 @@ Ribbon.Microsoft.Outlook.Explorer.xml:
             ...
 
 * Define a member of type `IRibbonUI` to store a reference to the ribbon object. Because it must be accessible from the task pane object, add a getter function for this member.
+* Define the handler function `onLoadRibbon` and assign the passed ribbon object to the member variable.
 * Define the handler function `onJoaTaskPaneGetPressed` in the Add-in class. Return the visibility state of the task pane.
 
 JoaAddin1.java:
@@ -49,6 +50,10 @@ JoaAddin1.java:
         public IRibbonUI getRibbon() {
             return ribbon;
         }
+        ...
+	public void onLoadRibbon(IRibbonUI ribbon) {
+		this.ribbon = ribbon;
+	}
         ...
         public boolean onJoaTaskPaneGetPressed(IRibbonControl control) {
             boolean ret = taskPane.isVisible();
@@ -64,7 +69,6 @@ ExplorerTaskPane.java:
 	public void onVisibleStateChange(_CustomTaskPane ctp) throws ComException {
 		Globals.getThisAddin().getRibbon().InvalidateControl("JoaTaskPane");
 	}
-
 
 
 
