@@ -44,17 +44,17 @@ Ribbon.Microsoft.Outlook.Explorer.xml:
 JoaAddin1.java:
 
     public class JoaAddin1 extends OutlookAddin {
-        ...
+        
         private IRibbonUI ribbon;
-        ...
+        
         public IRibbonUI getRibbon() {
             return ribbon;
         }
-        ...
+        
         public void onLoadRibbon(IRibbonUI ribbon) {
             this.ribbon = ribbon;
         }
-        ...
+        
         public boolean onJoaTaskPaneGetPressed(IRibbonControl control) {
             boolean ret = taskPane.isVisible();
             return ret; 
