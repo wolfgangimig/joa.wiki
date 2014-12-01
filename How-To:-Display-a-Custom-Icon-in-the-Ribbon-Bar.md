@@ -16,7 +16,7 @@ JoaAddin1.java:
 
     public JoaAddin1() {
         Globals.setThisAddin(this);
-        ribbonIcons = new IconManager(this.getClass());
+        ribbonIcons = new IconManager(this);
     }
 
 
