@@ -8,7 +8,7 @@ This page describes how to display a custom icon in the ribbon bar. It is based 
 ![Custom Button Image](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/CustomButtonImage.png)
 
 * Copy the icon [MyHappyFaceIcon.png](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/MyHappyFaceIcon.png) into the `addin1` package of the source folder "res".
-* Add a new member of type `IconManager` and initialize it in the constructor as follows:
+* Add a new member of type `IconManager` (from package com.wilutions.joa) and initialize it in the constructor as follows:
 
 JoaAddin1.java:
 
