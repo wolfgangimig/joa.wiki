@@ -40,3 +40,23 @@ JoaAddin1.java:
 
 * Save all changes, start the Add-in and start Outlook
 
+### Having only one getImage Callback
+Following the steps above, you will need one handler function for each custom image in the ribbon. If you assign the image file name to the `tag` attribute of the button definition, only one `getImage` handler is required.
+
+Ribbon.Microsoft.Outlook.Explorer.xml:
+
+    ...
+        <button id="SmileButton2" getImage="getRibbonImage" size="large"
+             tag="MyHappyFaceIcon.png"
+             label="Smile" />
+    </group>
+
+JoaAddin1.java:
+
+    public Dispatch getRibbonImage(IRibbonControl control) {
+        String imageFileName = control.getTag();
+        Dispatch picdisp = ribbonIcons.get(imageFileName);
+        return picdisp;
+    }
+
+
