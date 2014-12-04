@@ -41,7 +41,7 @@ JoaAddin1.java:
 * Save all changes, start the Add-in and start Outlook
 
 ### Having only one getImage Callback
-Following the steps above, you will need one handler function for each custom image in the ribbon. If you assign the image file name to the `tag` attribute of the button definition, only one `getImage` handler is required.
+Following the steps above, you will need one handler function for each button image in the ribbon. If you assign the image file name to the `tag` attribute of the button definition, only one `getImage` handler is required for all buttons.
 
 Ribbon.Microsoft.Outlook.Explorer.xml:
 
