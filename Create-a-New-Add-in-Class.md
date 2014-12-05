@@ -11,14 +11,15 @@ This page describes how to add a new Add-in class to an Add-in project.
 * Type "OutlookAddin" and select the entry "OutlookAddin..." in the list box below, click "OK.
 * Click "Finish"
 
-## Add a CoClass Annotation
-The Windows COM technology needs to be able to find the Add-in class in the Windows registry. Therefore a program ID and a GUID has to be assinged to the Add-in class.
+## Add Class Annotations
+The Windows COM technology needs to be able to find the Add-in class in the Windows registry. Therefore a program ID and a GUID has to be assinged to the Add-in class. Furthermore, the Add-in has to be registered with Outlook.
 
-* Insert the following `@CoClass` annotation before the Add-in class definition to prepare the next inputs
+* Insert the following `@CoClass` and `@DeclAddin` annotations before the Add-in class definition to prepare the next inputs
 
 JoaAddin1.java:
 
     @CoClass(progId = "PROGID", guid = "GUID")
+    @DeclAddin(friendlyName = "FNAME", description = "DESCR", application = OfficeApplication.Outlook, loadBehavior = LoadBehavior.LoadOnStart)
     public class JoaAddin1 extends OutlookAddin {
         ...
 
@@ -62,6 +63,5 @@ The class definition should look like this now:
     public class JoaAddin1 extends OutlookAddin {
     
     }
-
 
 
