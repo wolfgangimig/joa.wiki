@@ -13,7 +13,7 @@ A JOA Add-in can be easily debugged as stand-alone Java application, since it ru
 * Click button "Apply"
 
 ## Create Configuration to Register
-* Select the new debug configuration in the left list
+* Select the new debug configuration from the previous step in the left list
 * Click the Copy button (hint text: "Duplicates the ...") above the left list
 * Modify the configuration name, e.g. "JoaAddin1 Register"
 * Select tab "Arguments", enter "/RegisterServer user"
