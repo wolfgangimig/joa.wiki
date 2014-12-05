@@ -1,3 +1,7 @@
+## New Addin is not loaded
+
+* GUID might be in wrong format: missing curly braces or hyphens.
+
 ## Addin Keeps Deactivated
 
 * Start Windows registry editor
