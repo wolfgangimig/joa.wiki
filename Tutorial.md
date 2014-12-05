@@ -2,7 +2,7 @@ In this tutorial, a Microsoft Outlook Add-in is created that introduces a new Ri
 
 The entire code of the example Add-in can be found [here](https://github.com/wolfgangimig/joa/tree/master/java/examples/TutorialAddin1).
 
-The tutorial is based on version [R_0_4_0](https://github.com/wolfgangimig/joa/releases/tag/R_0_4_0).
+The tutorial is based on the current version which is mentioned at [Home](Home).
 
 The class name for the Add-in used here is `JoaAddin1` and it is placed in the package `addin1`. 
 
