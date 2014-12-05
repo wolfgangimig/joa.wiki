@@ -18,7 +18,7 @@ The Windows COM technology needs to be able to find the Add-in class in the Wind
 
 JoaAddin1.java:
 
-    @CoClass(progId = "JoaAddin1.Class", guid = "{d5f0439b-27ea-4848-a230-3fa5496ea5e1}")
+    @CoClass(progId = "PROGID", guid = "GUID")
     public class JoaAddin1 extends OutlookAddin {
         ...
 
