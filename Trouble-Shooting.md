@@ -1,6 +1,7 @@
 ## New Addin is not loaded
 
 * GUID might be in wrong format: missing curly braces or hyphens.
+* to be continued
 
 ## Addin Keeps Deactivated
 
