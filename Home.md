@@ -18,7 +18,8 @@ To get a picture of the opportunities please have a look at the [Proofs of Conce
 
 ## Current Version
 The current version is [R_0_4_0](https://github.com/wolfgangimig/joa/releases/tag/R_0_4_0).
-View the [change log](https://github.com/wolfgangimig/joa/blob/master/java/joa/version.txt).
+
+View the [change log](https://raw.githubusercontent.com/wolfgangimig/joa/master/java/joa/version.txt).
 
 ## Next Steps
 Your further reading might start with the [Tutorial](https://github.com/wolfgangimig/joa/wiki/Tutorial).
