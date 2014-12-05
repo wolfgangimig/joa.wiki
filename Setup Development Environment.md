@@ -27,5 +27,5 @@ The 64bit JDK is requried to develop Add-ins for 64bit Windows (Outlook might be
 
 
 ## Download JOA
-* Download JOA as [ZIP](https://github.com/wolfgangimig/joa/archive/master.zip) package or clone the GIT repository.
+* Download JOA as ZIP package or clone the GIT repository. Have a look at the [Home](Home) to find the current version.
 * Provide the "/java/lib" folder in an arbitrary directory. It is called **lib.dir** in the wiki pages.
