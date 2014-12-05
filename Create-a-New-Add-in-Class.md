@@ -19,10 +19,8 @@ The Windows COM technology needs to be able to find the Add-in class in the Wind
 `@CoClass(progId = "PROGID", guid = "{GUID}")`
 
 * Choose a program ID, e.g. the class name plus ".Class", and substitute it for the placeholder `PROGID`.
-* Create a GUID e.g. with [gitgen](http://www.guidgen.com/), e.g. "d5f0439b-27ea-4848-a230-3fa5496ea5e1"
-* GUIDs are case insensitive and must follow the format: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX" where "X" is a hexadezimal number character.
-* Enclose the GUID in curly braces: "{d5f0439b-27ea-4848-a230-3fa5496ea5e1}". 
-* Add an annotation of type `@CoClass`, e.g.: 
+* Create a GUID e.g. with [gitgen](http://www.guidgen.com/) and substitute it for the placeholder `GUID`.
+* The annotation definition should look like this now: 
 
 `@CoClass(progId = "JoaAddin1.Class", guid="{d5f0439b-27ea-4848-a230-3fa5496ea5e1}")`
 
