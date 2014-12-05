@@ -27,7 +27,7 @@ JoaAddin1.java:
 * Create a GUID e.g. with [gitgen](http://www.guidgen.com/) and substitute it for the placeholder `GUID`.
 * Choose a friendly name for the Add-in and replace `FNAME`. This name is displayed in the Outlook configuration and when the Add-in is loaded.
 * Choose a description for the Add-in and replace `DESCRIPTION`. The description is displayed in the Outlook configuration.
-* Make sure the GUID is enclosed in curly braces and has hyphens at the correct places.
+* Make sure the GUID is enclosed in curly braces.
 * Press CTRL-SHIFT-O and Eclipse finds the required import statements.
 
 ## Code Summary
