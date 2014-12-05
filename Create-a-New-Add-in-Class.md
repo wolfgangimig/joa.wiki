@@ -14,9 +14,13 @@ This page describes how to add a new Add-in class to an Add-in project.
 ## Add a CoClass Annotation
 The Windows COM technology needs to be able to find the Add-in class in the Windows registry. Therefore a program ID and a GUID has to be assinged to the Add-in class.
 
-* Copy the following annotation before the Add-in class definition to prepare the next inputs:
+* Copy the following `@CoClass` annotation before the Add-in class definition to prepare the next inputs
 
-`@CoClass(progId = "PROGID", guid = "{GUID}")`
+JoaAddin1.java:
+
+    @CoClass(progId = "JoaAddin1.Class", guid = "{d5f0439b-27ea-4848-a230-3fa5496ea5e1}")
+    public class JoaAddin1 extends OutlookAddin {
+        ...
 
 * Choose a program ID, e.g. the class name plus ".Class", and substitute it for the placeholder `PROGID`.
 * Create a GUID e.g. with [gitgen](http://www.guidgen.com/) and substitute it for the placeholder `GUID`.
