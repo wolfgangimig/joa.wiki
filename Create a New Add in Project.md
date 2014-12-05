@@ -25,7 +25,7 @@ This page describes how to create a new Add-in project.
 * In dialog "Properties for ..." select "Java Build Path" in the left tree
 * Select tab "Libraries"
 * Click button "Add External JARs..."
-* Navigate to the [**lib.dir**](Setup-Development-Environment) that contains the JOA libraries and choose "joa.jar" (Hint: there is also a joa-with _out_ -dlls.jar, which is for packaged applications and not suitable here).
+* Navigate to the [**lib.dir**](Setup-Development-Environment) that contains the JOA libraries and choose "joa.jar" (Hint: there is also a joa-without-dlls.jar, which is for packaged applications and not suitable here).
 * Expand the entry "joa-with-dlls.jar" in the libraries list and select "Source attachment..."
 * Click button "Edit..."
 * Select "External Location" and click "External File..." 
