@@ -22,7 +22,9 @@ The Windows COM technology needs to be able to find the Add-in class in the Wind
 * Create a GUID e.g. with [gitgen](http://www.guidgen.com/) and substitute it for the placeholder `GUID`.
 * The annotation definition should look like this now: 
 
-`@CoClass(progId = "JoaAddin1.Class", guid="{d5f0439b-27ea-4848-a230-3fa5496ea5e1}")`
+    @CoClass(progId = "JoaAddin1.Class", guid = "{d5f0439b-27ea-4848-a230-3fa5496ea5e1}")
+    public class JoaAddin1 extends OutlookAddin {
+        ...
 
 * Make sure the GUID is enclosed in curly braces.
 * Press CTRL-SHIFT-O and Eclipse finds the required import statements.
