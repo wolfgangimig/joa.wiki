@@ -16,6 +16,8 @@ To get a picture of the opportunities please have a look at the [Proofs of Conce
 * Java IDE, e.g. Eclipse Juno or newer
 * JOA, download as ZIP archive or clone the GIT repository.
 
+## Current Version
+The current version is [R_0_4_0](https://github.com/wolfgangimig/joa/releases/tag/R_0_4_0).
 
 
 Your further reading might start with the [Tutorial](https://github.com/wolfgangimig/joa/wiki/Tutorial).
