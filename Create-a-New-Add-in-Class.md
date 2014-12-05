@@ -32,7 +32,7 @@ JoaAddin1.java:
     public class JoaAddin1 extends OutlookAddin {
         ...
 
-* Make sure the GUID is enclosed in curly braces.
+* Make sure the GUID is enclosed in curly braces and has hyphens at the correct places.
 * Press CTRL-SHIFT-O and Eclipse finds the required import statements.
 
 ## Add an Add-in Declaration
