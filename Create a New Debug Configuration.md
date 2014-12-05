@@ -36,15 +36,18 @@ A JOA Add-in can be easily debugged as stand-alone Java application, since it ru
 
 The console window should display an output like this:
 
-
-    joa.dll loaded from C:\Users\Wolfgang\AppData\Local\Temp\joa_0_1_0\32\joa.dll
-    Java Add-in for Microsoft Outlook Version=0.1.0
-    javaHome=D:\Program Files (x86)\Java\jdk1.8.0_20\jre
+    javaHome=D:\Program Files\Java\jdk1.8.0_25\jre
     isSelfContainedApp=false
-    Register Addin for user at path="D:\Program Files (x86)\Java\jdk1.8.0_20\jre\bin\javaw.exe" -classpath "D:\java\workspace_jaddin\addin1\bin;D:\git\joa\java\lib;D:\git\joa\java\lib\joa-with-dlls.jar" com.wilutions.joa.AddinApplication
+    Register for user at path="D:\Program Files\Java\jdk1.8.0_25\jre\bin\javaw.exe" -classpath "D:\java\workspace_joa\CustomAppointment\bin;D:\git\joa\java\lib;D:\git\joa\java\lib\joa.jar" com.wilutions.joa.AddinApplication
+    joa.dll loaded from C:\Users\Wolfgang\AppData\Local\Temp\joa_0_4_0\joa64.dll
+    register custapp.AppointmentAddin /user
+    registerAddin app=Outlook, progId=AppointmentAddin.Class
+    C:\Windows\SysWOW64\regsvr32 /s /n  /i:"user AppointmentAddin.Class" "C:\Users\Wolfgang\AppData\Local\Temp\joa_0_4_0\joa32.dll"
+    C:\Windows\System32\regsvr32 /s /n  /i:"user AppointmentAddin.Class" "C:\Users\Wolfgang\AppData\Local\Temp\joa_0_4_0\joa64.dll"
+    registerAddin app=Outlook, progId=JoaUtilAddin.Class
 
 
-_Hint: If you receive the exception "java.lang.ClassNotFoundException: com.wilutions.com.module.Module", repeat carefully the steps that set up the [annotation processor](Create-New-Add-in-Project#add-annotation-processor)._
+_Hint: If you receive the exception "java.lang.ClassNotFoundException: com.wilutions.com.module.Module", repeat carefully the steps that set up the [annotation processor](Create-New-Add-in-Project#add-annotation-processor). If everything seems to be OK, clean and re-build the project_
 
 
 * Check the other debug configurations. When starting the configuration to "Debug/Run" (without arguments), the program keeps running until it is stopped in the debugger. The debugger window can be opened via "Window" - "Show View" - "Other..." - "Debug" - "Debug". In order to kill the program, right-click on the program name entry and click "Terminate and Remove".
