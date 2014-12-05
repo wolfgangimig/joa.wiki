@@ -12,7 +12,7 @@ A modal dialog stays always on top of the Outlook explorer or inspector window. 
         });
 
 
-Whereby `Dialog1` is a class derived from `ModalDialog`. It has to implement the function `createScene`, which builds the JavaFX scene object.
+Whereby `Dialog1` is a class derived from `ModalDialogFX`. It has to implement the function `createScene`, which builds the JavaFX scene object.
 
 Showing the dialog has to be an asynchronous task, otherwise Outlook would be blocked from processing any messages, including those that were sent to access its object model. 
 
@@ -32,7 +32,7 @@ This example is based on the [tutorial](Tutorial) project. The custom task pane 
 
 Dialog1.java:
 
-    public class Dialog1 extends ModalDialog<String> {
+    public class Dialog1 extends ModalDialogFX<String> {
 
         public Dialog1() {
             setTitle("Tutorial Dialog");
