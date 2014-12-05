@@ -8,7 +8,7 @@ A JOA Add-in can be easily debugged as stand-alone Java application, since it ru
 * Press the New button (hint text: "New launch configuration") above the left list
 * Enter a name, e.g. "JoaAddin1"
 * Select a project, e.g. "TutorialAddin1"
-* Enter as "Main class": "com.wilutions.joa.AddinApplication"
+* Enter as "Main class": `com.wilutions.joa.AddinApplication`
 * Optional: select tab "Arguments", enter "-ea" as "VM arguments" to enable assertions
 * Click button "Apply"
 
@@ -16,14 +16,14 @@ A JOA Add-in can be easily debugged as stand-alone Java application, since it ru
 * Select the new debug configuration from the previous step in the left list
 * Click the Copy button (hint text: "Duplicates the ...") above the left list
 * Modify the configuration name, e.g. "JoaAddin1 Register"
-* Select tab "Arguments", enter "/RegisterServer user"
+* Select tab "Arguments", enter `/RegisterServer user`
 * Click button "Apply"
 
 ## Create Configuration to Unregister
-* Select the new debug configuration in the left list
+* Select the new debug configuration from the previous step in the left list
 * Click the Copy button (hint text: "Duplicates the ...") above the left list
 * Modify the configuration name, e.g. "JoaAddin1 Unregister"
-* Select tab "Arguments", enter "/UnregisterServer user"
+* Select tab "Arguments", enter `/UnregisterServer user`
 * Click button "Apply"
 
 ## Finished
