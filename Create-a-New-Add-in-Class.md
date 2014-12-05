@@ -19,13 +19,13 @@ The Windows COM technology needs to be able to find the Add-in class in the Wind
 JoaAddin1.java:
 
     @CoClass(progId = "PROGID", guid = "{GUID}")
-    @DeclAddin(friendlyName = "FNAME", description = "DESCRIPTION", application = OfficeApplication.Outlook, loadBehavior = LoadBehavior.LoadOnStart)
+    @DeclAddin(friendlyName = "NAME", description = "DESCRIPTION", application = OfficeApplication.Outlook, loadBehavior = LoadBehavior.LoadOnStart)
     public class JoaAddin1 extends OutlookAddin {
         ...
 
 * Choose a program ID, e.g. the class name plus ".Class", and substitute it for the placeholder `PROGID`.
 * Create a GUID e.g. with [gitgen](http://www.guidgen.com/) and substitute it for the placeholder `GUID`.
-* Choose a friendly name for the Add-in and replace `FNAME`. This name is displayed in the Outlook configuration and when the Add-in is loaded.
+* Choose a friendly name for the Add-in and replace `NAME`. This name is displayed in the Outlook configuration and when the Add-in is loaded.
 * Choose a description for the Add-in and replace `DESCRIPTION`. The description is displayed in the Outlook configuration.
 * Make sure the GUID is enclosed in curly braces.
 * Press CTRL-SHIFT-O and Eclipse finds the required import statements.
