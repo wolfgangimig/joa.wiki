@@ -26,7 +26,7 @@ JoaAddin1.java:
 * Choose a program ID, e.g. the class name plus ".Class", and substitute it for the placeholder `PROGID`.
 * Create a GUID e.g. with [gitgen](http://www.guidgen.com/) and substitute it for the placeholder `GUID`.
 * Choose a friendly name for the Add-in and replace `FNAME`. This name is displayed in the Outlook configuration and when the Add-in is loaded.
-* Choose a description for the Add-in and replace 'DESCRIPTION'. The description is displayed in the Outlook configuration.
+* Choose a description for the Add-in and replace `DESCRIPTION`. The description is displayed in the Outlook configuration.
 * The annotation definition should look like this now: 
 
 JoaAddin1.java:
@@ -38,17 +38,6 @@ JoaAddin1.java:
 
 * Make sure the GUID is enclosed in curly braces and has hyphens at the correct places.
 * Press CTRL-SHIFT-O and Eclipse finds the required import statements.
-
-## Add an Add-in Declaration
-Add-ins require to be registered with Microsoft Outlook. The JOA annotation processor looks for classes annotated with `@DeclAddin` and prepares the registration.
-* Choose a "friendly name" for the Add-in. This name is displayed in the Outlook configuration and when the Add-in is loaded.
-* Choose a "description" for the Add-in. The description is displayed in the Outlook configuration.
-* Select the load behavior, which defines, whether the Add-in is loaded on start or when the user tries to interact with it the first time.
-* Example:
-
-`@DeclAddin(application = OfficeApplication.Outlook, loadBehavior = LoadBehavior.LoadOnStart, friendlyName = "My First JOA Add-in", description = "Example for an Outlook Add-in developed in Java")`
-
-* Press CTRL-SHIFT-O and Eclipse adds the required import statements.
 
 ## Code Summary
 The class definition should look like this now:
@@ -66,4 +55,3 @@ The class definition should look like this now:
     public class JoaAddin1 extends OutlookAddin {
     
     }
-
