@@ -19,17 +19,20 @@ The Windows COM technology needs to be able to find the Add-in class in the Wind
 JoaAddin1.java:
 
     @CoClass(progId = "PROGID", guid = "GUID")
-    @DeclAddin(friendlyName = "FNAME", description = "DESCR", application = OfficeApplication.Outlook, loadBehavior = LoadBehavior.LoadOnStart)
+    @DeclAddin(friendlyName = "FNAME", description = "DESCRIPTION", application = OfficeApplication.Outlook, loadBehavior = LoadBehavior.LoadOnStart)
     public class JoaAddin1 extends OutlookAddin {
         ...
 
 * Choose a program ID, e.g. the class name plus ".Class", and substitute it for the placeholder `PROGID`.
 * Create a GUID e.g. with [gitgen](http://www.guidgen.com/) and substitute it for the placeholder `GUID`.
+* Choose a friendly name for the Add-in and replace `FNAME`. This name is displayed in the Outlook configuration and when the Add-in is loaded.
+* Choose a description for the Add-in and replace 'DESCRIPTION'. The description is displayed in the Outlook configuration.
 * The annotation definition should look like this now: 
 
 JoaAddin1.java:
 
     @CoClass(progId = "JoaAddin1.Class", guid = "{d5f0439b-27ea-4848-a230-3fa5496ea5e1}")
+    @DeclAddin(friendlyName = "My First JOA Add-in", description = "Example for an Outlook Add-in developed in Java", application = OfficeApplication.Outlook, loadBehavior = LoadBehavior.LoadOnStart)
     public class JoaAddin1 extends OutlookAddin {
         ...
 
@@ -63,5 +66,4 @@ The class definition should look like this now:
     public class JoaAddin1 extends OutlookAddin {
     
     }
-
 
