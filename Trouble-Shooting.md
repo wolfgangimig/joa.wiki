@@ -1,7 +1,7 @@
 ## New Addin is not loaded
 
 * GUID might be in wrong format: missing curly braces or hyphens.
-* to be continued
+* Classpath is too long: When the addin is registered, the command line to start the addin is inserted into the registry under `HKEY_CURRENT_USER\Software\Classes\Wow6432Node\CLSID\<guid>\LocalServer32`. This value can have only 16383 characters. The addin is not loaded by Outlook, if the classpath is longer.
 
 ## Addin Keeps Deactivated
 
