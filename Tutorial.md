@@ -166,7 +166,7 @@ A task pane integrates with an explorer or inspector window and is usually docke
 ![Custom Task Pane](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/CustomTaskPane.png)
 
 * Create a new Java class named `ExplorerTaskPane` in the package `addin1`
-* Specify `com.wilutions.joa.TaskPane` as superclass
+* Specify `com.wilutions.joa.TaskPaneFX` as superclass
 * Implement the function `createScene` which is abstract in the superclass, e.g. create a scene with a single button. The class might look as follows:
 
 ExplorerTaskPane.java:
