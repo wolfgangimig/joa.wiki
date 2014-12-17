@@ -9,3 +9,13 @@ style.css:
 
 
 ![Known problem with  Combobox](https://github.com/wolfgangimig/joa/blob/master/wiki/tutorial/images/Knp_ComboboxExtent.png)
+
+
+This does not happen, if a new style object is created and explicitly assigned to the pane that is passed in the constructor of `Scene`.
+
+style.css:
+
+    .mygridpane {
+         -fx-background-image: url("background.jpg");
+    }
+
