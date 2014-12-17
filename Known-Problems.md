@@ -2,6 +2,7 @@
 The select list for a Combobox or ChoiceBox paints the scene background right to and at the bottom of the list, if the style sheet assigns a background image to the root pane:
 
 style.css:
+
     .root {
         -fx-background-image: url("background.jpg");
     }
