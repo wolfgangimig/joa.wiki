@@ -23,4 +23,5 @@ ControllerClass.java:
 
     GridPane gridPane = new GridPane();
     gridPane.setStyleClass("mygridpane");
+    Scene scene = new Scene(gridPane);
 
