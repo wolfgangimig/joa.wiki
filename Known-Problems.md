@@ -19,3 +19,8 @@ style.css:
          -fx-background-image: url("background.jpg");
     }
 
+ControllerClass.java:
+
+    GridPane gridPane = new GridPane();
+    gridPane.setStyleClass("mygridpane");
+
