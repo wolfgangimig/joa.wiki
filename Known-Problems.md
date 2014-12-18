@@ -15,13 +15,13 @@ This does not happen, if a new style class is created and explicitly assigned to
 
 style.css:
 
-    .mygridpane {
+    .myroot {
          -fx-background-image: url("background.jpg");
     }
 
 ControllerClass.java:
 
-    GridPane gridPane = new GridPane();
-    gridPane.setStyleClass("mygridpane");
-    Scene scene = new Scene(gridPane);
+    GridPane grid = new GridPane();
+    grid.getStyleClass().add("myroot");
+    Scene scene = new Scene(grid);
 
