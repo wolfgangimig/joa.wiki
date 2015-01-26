@@ -29,7 +29,7 @@ TutorialApplication.java:
 ### 2. Create a deploy.xml script based on the template
 
 * Copy the directory [lib/deploy](https://github.com/wolfgangimig/joa/tree/master/java/lib/deploy) and all included files into the project directory "TutorialAddin1".
-* Edit the file TutorialAddin1/deploy/deploy.xml and modify the following properties:
+* Edit the file TutorialAddin1/deploy/deploy.xml and modify the following properties. The comment above each property gives some more information about it.
 
 deploy.xml:
 
@@ -44,6 +44,7 @@ deploy.xml:
         ...
         <property name="install.all-users" value="false" />
         ...
+        <property name="lib.dir" value="${project.dir}/../../lib" />
 
 
 * Save the changes
