@@ -67,7 +67,7 @@ The build process starts and finishes with the following line which mentions a p
 ### 4. Insert the custom actions into the .wxs file
 
 * Open the file "TutorialAddin1/deploy/32/package/windows/JOA Tutorial Addin.wxs". E.g. right-click file in Package Explorer, select "Open With - Text Editor".
-* Insert the following lines into the .wxs file. This lines define the custom actions to be executed to register or un-register the Add-in.
+* Insert the following lines between the comments with "`...Lines to insert...`" into the .wxs file. This lines define the custom actions to be executed to register or un-register the Add-in.
 
 JOA Tutorial Addin.wxs:
 
