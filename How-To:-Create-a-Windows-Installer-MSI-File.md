@@ -47,6 +47,13 @@ deploy.xml:
         <property name="lib.dir" value="${project.dir}/../../lib" />
 
 
+If the Addin application JAR is build from classes of several projects, add the classes directory of this projects at:
+
+        <!-- Define which class files to include -->
+        <fileset dir="${project.dir}/bin" />
+        <!-- other projects: fileset dir="${project.dir}/../other-project/bin" / -->
+
+
 * Save the changes
 
 ### 3. Perform a first run to obtain a .wxs file
