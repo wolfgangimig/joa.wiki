@@ -61,6 +61,8 @@ The build process starts and finishes with the following line which mentions a p
 
     Config files are saved to C:\Users\...\AppData\Local\Temp\fxbundler...\windows. Use them to customize package.
 
+_Hint: Ignore line "The jar joa.jar has a main class ... that does not match the declared ..._
+
 * Navigate to the directory and copy the files "JOA Tutorial Addin.wxs" and "JOA Tutorial Addin.ico" to "TutorialAddin1/deploy/32/package/windows".
 * Refresh the Package Explorer view: right-click "TutorialAddin1", select "Refresh".
 
