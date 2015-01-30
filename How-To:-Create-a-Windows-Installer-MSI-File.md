@@ -124,3 +124,6 @@ The packaged application depends on Visual Studio 2010 Runtime Components which 
  
 ### 8. Show STDOUT messages
 In order to see messages printed on stdout, start the application in the target directory with command line option "/Debug". 
+
+### 9. FAQ
+* Error "no main class" during installation is usually caused by an incomplete classpath. Check property `application.classpath`, list of source dirs at `<!-- Define what files to include -->` and list of depencencies at `Add dependencies from ${application.classpath}`.
