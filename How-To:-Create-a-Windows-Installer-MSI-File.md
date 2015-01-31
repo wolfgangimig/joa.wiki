@@ -40,7 +40,7 @@ deploy.xml:
         ...
         <property name="javafx.main.class" value="addin1.TutorialApplication" />
         ...
-        <property name="application.classpath" value="joa.jar" />
+        <property name="application.classpath" value="joa_without_dlls.jar" />
         ...
         <property name="install.all-users" value="false" />
         ...
@@ -52,6 +52,15 @@ If the Addin application JAR is build from classes of several projects, add the 
         <!-- Define which class files to include -->
         <fileset dir="${project.dir}/bin" />
         <!-- other projects: fileset dir="${project.dir}/../other-project/bin" / -->
+
+
+Additional required JAR files that were listed in the `application.classpath` property have to be added at:
+
+	<!--
+	    Add dependencies from ${application.classpath} 
+	-->
+        <fx:fileset dir="other-lib-dir" includes="*.jar" />
+
 
 
 * Save the changes
