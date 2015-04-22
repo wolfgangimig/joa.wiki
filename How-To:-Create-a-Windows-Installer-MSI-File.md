@@ -136,4 +136,4 @@ In order to see messages printed on stdout, start the application in the target 
 
 ### 9. FAQ
 * Error "no main class" during installation is usually caused by an incomplete classpath. Check property `application.classpath`, list of source dirs at `<!-- Define what files to include -->` and list of depencencies at `Add dependencies from ${application.classpath}`.
-* Error "...failed to create task or type javafx:com.sun.javafx.tools.ant:application..." is caused by using a JRE instead of a JDK.
+* Error "...failed to create task or type javafx:com.sun.javafx.tools.ant:application..." is flagged when using a JRE instead of a JDK.
