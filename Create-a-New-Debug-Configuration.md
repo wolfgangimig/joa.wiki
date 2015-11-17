@@ -1,4 +1,4 @@
-A JOA Add-in can be easily debugged as stand-alone Java application, since it runs in a separate process from Microsoft Outlook. In order to run and debug, register and unregister the Add-in, three debug configurations are created in the following.
+A JOA Add-in can be easily debugged as stand-alone Java application, since it runs in a separate process. In order to run and debug, register and unregister the Add-in, three debug configurations are created in the following.
 
 [Required previous step: Create Add-in Class](Create-a-New-Add-in-Class)
 
