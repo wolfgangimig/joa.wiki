@@ -1,4 +1,4 @@
-When a mail is sent, Outlook fires the event [ItemSend](https://msdn.microsoft.com/EN-US/library/office/ff865076.aspx) which is defined in the interface `ApplicationEvents_11`. Class `OutlookAddin` is already registered with this interface and implements an empty default implementation for this event. Thus, in order to capture the `ItemSend` event, you only need to overload the default implementation in your Addin class. Capturing the [NewMailEx](https://msdn.microsoft.com/EN-US/library/office/ff863686.aspx), which is called for each received mail, works the same.
+When a mail is sent, Outlook fires the event [ItemSend](https://msdn.microsoft.com/EN-US/library/office/ff865076.aspx) which is defined in the interface `ApplicationEvents_11`. Class `OutlookAddin` is already registered with this interface and implements an empty default implementation. Thus, in order to capture `ItemSend`, you only need to overload the default implementation in your Addin class. Capturing the [NewMailEx](https://msdn.microsoft.com/EN-US/library/office/ff863686.aspx), which is called for each received mail, works the same.
 
 ### Example for ItemSend
 
