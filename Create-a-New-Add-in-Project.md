@@ -3,7 +3,7 @@ This page describes how to create a new Add-in project.
 [Required previous step: Create a New Eclipse Workspace](Create-a-New-Eclipse-Workspace)
 
 ## Create new Java Project
-* Start Eclipse and choose a [workspace prepared for Add-in development](Configure-Eclipse-Workspace)
+* Start Eclipse and choose a [workspace prepared for Add-in development](Create-a-New-Eclipse-Workspace)
 * In the main menu, click "File - New - Project..."
 * Select "Java Project", "Next >"
 * Enter a project name, e.g. "addin1"
