@@ -40,6 +40,7 @@ In order to display a custom image in the item, define a callback function in th
 		</contextMenus>
 
 
+   Add-in class:
 	public void onMenuButtonClicked(IRibbonControl control) {
 		Object owner = getApplication().ActiveExplorer();
 		String controlId = control.getId();
