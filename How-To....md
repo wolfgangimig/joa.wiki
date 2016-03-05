@@ -8,4 +8,6 @@
 
 [How To: Create a Windows Installer MSI File](https://github.com/wolfgangimig/joa/wiki/How-To:-Create-a-Windows-Installer-MSI-File)
 
-[How To: Capture send/receive events](https://github.com/wolfgangimig/joa/wiki/How-To:-Capture-send-receive-events)
+[How To: Capture Send/Receive Events](https://github.com/wolfgangimig/joa/wiki/How-To:-Capture-send-receive-events)
+
+[How To: Add a Context Menu Item](https://github.com/wolfgangimig/joa/wiki/How-To:-Capture-send-receive-events)
