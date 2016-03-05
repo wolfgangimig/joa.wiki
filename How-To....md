@@ -10,4 +10,4 @@
 
 [How To: Capture Send/Receive Events](https://github.com/wolfgangimig/joa/wiki/How-To:-Capture-send-receive-events)
 
-[How To: Add a Context Menu Item](https://github.com/wolfgangimig/joa/wiki/How-To:-Capture-send-receive-events)
+[How To: Add a Context Menu Item](https://github.com/wolfgangimig/joa/wiki/How-To:-Add-Context-Menu-Item)
