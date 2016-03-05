@@ -24,9 +24,12 @@ The button click handler has to be defined in the add-in class as follows:
 	}
 
 
-In order to display a custom image in the item, define a callback function in the XML attribute "getImage" that returns the image. The function has to be implemented in the Add-in class similar to the click handler. The button label, visible state, etc. can also be requested by callback functions. The following example puts it all together:
+In order to display a custom image in the item, define a callback function in the XML attribute "getImage" that returns the image. The function has to be implemented in the Add-in class similar to the click handler. The button label, visible state, etc. can also be requested by callback functions. The following example shows how to achieve this:
 
-    Custom UI XML:
+
+Custom UI XML:
+
+
 		<contextMenus>
 			<contextMenu idMso="ContextMenuMailItem">
 				<menuSeparator id="MySeparator" />
@@ -40,7 +43,8 @@ In order to display a custom image in the item, define a callback function in th
 		</contextMenus>
 
 
-   Add-in class:
+Add-in class:
+
 	public void onMenuButtonClicked(IRibbonControl control) {
 		Object owner = getApplication().ActiveExplorer();
 		String controlId = control.getId();
@@ -59,3 +63,5 @@ In order to display a custom image in the item, define a callback function in th
 		return true;
 	}
 
+
+_Hint: Make sure you have an XML namespace definition newer than "...2006...": xmlns="http://schemas.microsoft.com/office/2009/07/customui". Otherwise context menu tags will cause Outlook to ignore the entire custom UI definition - your ribbon bar will not be displayed._
