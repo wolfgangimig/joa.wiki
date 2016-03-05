@@ -62,7 +62,7 @@ Create the XML file for the Ribbon definition:
 Ribbon.Microsoft.Outlook.Explorer.xml:
 
     <?xml version="1.0" encoding="utf-8"?>
-    <customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui">
+    <customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
     	<ribbon>
     		<tabs>
      			<tab id="ExplorerTab" label="JOA Tutorial">
