@@ -47,8 +47,9 @@ The console window should display an output like this:
     registerAddin app=Outlook, progId=JoaUtilAddin.Class
 
 
-_Hint: If you receive the exception "java.lang.ClassNotFoundException: com.wilutions.com.module.Module", repeat carefully the steps that set up the [annotation processor](Create-New-Add-in-Project#add-annotation-processor). If everything seems to be OK, clean and re-build the project_
+_Hint: If you receive the exception "java.lang.ClassNotFoundException: com.wilutions.com.module.Module", repeat carefully the steps that set up the [annotation processor](Create-a-New-Add-in-Project#add-annotation-processor). If everything seems to be OK, clean and re-build the project_
 
+https://github.com/wolfgangimig/joa/wiki/Create-a-New-Add-in-Project#add-annotation-processor
 
 * Check the other debug configurations. When starting the configuration to "Debug/Run" (without arguments), the program keeps running until it is stopped in the debugger. The debugger window can be opened via "Window" - "Show View" - "Other..." - "Debug" - "Debug". In order to kill the program, right-click on the program name entry and click "Terminate and Remove".
 * After executing a debug configuration, the configuration gets available in the drop down menu next to the button with the green "bug" icon.
