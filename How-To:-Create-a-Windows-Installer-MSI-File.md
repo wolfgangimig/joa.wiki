@@ -1,4 +1,4 @@
-_This steps are based on a manual of ORACLE for [Deploying JavaFX Applications](https://docs.oracle.com/javafx/2/deployment/self-contained-packaging.htm). Unfortunately, some JDK 8 versions do not produce reliably results. It is recommended to use an installer tool that copies the entire JRE into the target directory._
+_This steps are based on a manual of ORACLE for [Deploying JavaFX Applications](https://docs.oracle.com/javafx/2/deployment/self-contained-packaging.htm). Unfortunately, some JDK 8 versions do not produce reliably results. It is recommended to use an installer tool that copies your application and the entire JRE into the target directory._
 
 
 This page describes how to create a Windows Installer file for a self-contained Java application (includes a JVM). 
